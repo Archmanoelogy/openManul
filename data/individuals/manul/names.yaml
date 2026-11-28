@@ -72,7 +72,8 @@
     en: George
     ru: Жорик
   alias: 
-    ru: Жора
+    ru:
+    - Жора
 - ID: Eve_2020
   name:
     zh: 夏娃
@@ -276,6 +277,9 @@
     en: Azu
     ru: Аз
     ja: アズ
+  alias:
+    zh:
+    - 阿祖
 - ID: Nar_2021
   name:
     zh: 纳尔
@@ -440,6 +444,12 @@
     en: Klyon
     ru: Клён
     ja: クリョン
+  alias:
+    zh:
+    - 上野无名氏
+    - X先生
+    ja:
+    - Novosibirsk
 - ID: Fellini_2020
   name:
     zh: 费里尼
@@ -626,6 +636,9 @@
     zh: 巴尤恩
     en: Bajun
     ru: Баюн
+  alias:
+    zh:
+    - 雪花大哥
 - ID: Akar_2020
   name:
     en: Akar

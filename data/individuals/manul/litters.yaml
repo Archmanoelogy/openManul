@@ -1,3 +1,42 @@
+- ID: 'Saitama~Tabby~2012'
+  place: Saitama
+  mother: Tabby_2008
+  father: Oscar_2006
+  year_1: '2014.04.21'
+  kittens:
+  - Honey_2012
+  links: []
+- ID: 'Saitama~Tabby~2014'
+  place: Saitama
+  mother: Tabby_2008
+  father: Oscar_2006
+  year_1: '2014.04.18'
+  kittens:
+  - Hal_2014
+  - Shar_2014
+  - Sural_2014
+  - Bol_2014
+  links: []
+- ID: 'NSKZOO~Markiza~2014'
+  place: NSKZOO
+  mother: Markiza_2010
+  father: Khan_2006
+  year_1: '2014.05.15'
+  kittens:
+  - Lastochka_2014
+  - Lev_2014
+  - Altai_2014
+  links: []
+- ID: 'NSKZOO~Markiza~2015'
+  place: NSKZOO
+  mother: Markiza_2010
+  father: Karaganda_wild
+  year_1: '2015.04.01'
+  kittens:
+  - Chomutov-Nsk_2015
+  - Maneki-neko_2015
+  - Innokenty_2015
+  links: []
 - ID: 'Wild~Xining~2015'
   place: The-Wild
   nature: 
@@ -6,6 +45,92 @@
   kittens:
   - SunSimiao_2015
   - SunXiaomei_2015
+  links: []
+- ID: 'NSKZOO~Markiza~2016'
+  place: NSKZOO
+  mother: Markiza_2010
+  father: Karaganda_wild
+  year_1: '2016.04.07'
+  kittens:
+  - Mia_2016
+  - Altai_2016
+  - Klyon_2016
+  - Dima_2016
+  - Kisa_2016
+  - Sasza_2016
+  - Lenissei_2016
+  links: []
+- ID: 'NSKZOO~Lastochka~2016'
+  place: NSKZOO
+  mother: Lastochka_2014
+  father: Timofey_2013
+  year_1: '2016.04.21'
+  kittens:
+  - Aisha_2016
+  - Nazar_2016
+  - Bartok_2016
+  - Muztau_2016
+  - Zoe-Lyon_2016
+  - Mania_2016
+  links: []
+- ID: 'Saitama~Shar~2017'
+  place: Saitama
+  mother: Shar_2014
+  father: Lev_2014
+  year_1: '2017.04.20'
+  kittens:
+  - Primula_2017
+  - Lotus_2017
+  - Oliva_2017
+  - Iris_2017
+  - Grusha_2017
+  links: []
+- ID: 'NSKZOO~Lastochka~2018'
+  place: NSKZOO
+  mother: Lastochka_2014
+  father: Zelenogorsk_wild
+  year_1: '2018.05.07'
+  kittens:
+  - George_2018
+  - Khvostik_2018
+  - Kosoglazik_2018
+  links: []
+- ID: 'NSKZOO~Aisha~2018'
+  place: NSKZOO
+  mother: Aisha_2016
+  father: Karaganda_wild
+  year_1: '2018.05.20'
+  kittens:
+  - Zara_2018
+  - Altai_2018
+  - Dersu_2018
+  - Drachun_2018
+  links: []
+- ID: 'Nasu~Polly~2019'
+  place: Nasu
+  mother: Polly_2015
+  father: Bol_2014
+  year_1: '2019.04.22'
+  kittens:
+  - Azu_2019
+  - Eru_2019
+  links: []
+- ID: 'NSKZOO~Zara~2020'
+  place: NSKZOO
+  mother: Zara_2018
+  father: Zelenogorsk_wild
+  year_1: '2020.06.01'
+  kittens:
+  - Eve_2020
+  links: []
+- ID: 'NSKZOO~Aisha~2020'
+  place: NSKZOO
+  mother: Aisha_2016
+  father: Karaganda_wild
+  year_1: '2020.06.07'
+  kittens:
+  - Achi_2020
+  - Adele_2020
   links: []
 - ID: 'NSKZOO~Lastochka~2020'
   place: NSKZOO
@@ -19,6 +144,15 @@
   - Lolo_2020
   - Pepe_2020
   - Timofey_2020
+  links: []
+- ID: 'Ueno~Primula~2021'
+  place: Ueno
+  mother: Primula_2017
+  father: Klyon_2016
+  year_1: '2021.03.28'
+  kittens:
+  - Nar_2021
+  - Minya_2021
   links: []
 - ID: 'NSKZOO~Mia~2022'
   place: NSKZOO
@@ -41,3 +175,36 @@
   notes:
     zh: |
       园方未公布父亲信息，可能是乔治、伯爵或泽列。<omr>1</omr>
+- ID: 'NSKZOO~Eve~2023'
+  place: NSKZOO
+  mother: Eve_2020
+  father: George_2018
+  year_1: '2023.04.29'
+  kittens:
+  - Molniya_2023
+  - Veselka_2023
+  - Grustinka_2023
+  - Kokos_2023
+  - Finik_2023
+  links: []
+- ID: ''
+  place:
+  mother: Primula_2017
+  father: Klyon_2016
+  year_1: '2024.04.13'
+  kittens:
+  - Safran_2024
+  - Abrikos_2024
+  - Figa_2024
+  links: []
+- ID: 'Kobe~Azu~2024'
+  place: Kobe
+  mother: Azu_2019
+  father: Nar_2021
+  year_1: '2024.04.19'
+  kittens:
+  - Oto_2024
+  - Teru_2024
+  - Nagomu_2024
+  - Mei_2024
+  links: []
