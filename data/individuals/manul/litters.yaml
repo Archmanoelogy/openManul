@@ -6,6 +6,15 @@
   kittens:
   - Honey_2012
   links: []
+- ID: 'Nordens-Ark~Micha~2014'
+  place: Nordens-Ark
+  mother: Micha_2010
+  father: Pabu_2010
+  year_1: '2014.04.01'
+  kittens:
+  - Borsika_2014
+  - Bjorna_2014
+  links: []
 - ID: 'Saitama~Tabby~2014'
   place: Saitama
   mother: Tabby_2008
@@ -36,6 +45,17 @@
   - Chomutov-Nsk_2015
   - Maneki-neko_2015
   - Innokenty_2015
+  links: []
+- ID: 'Nordens-Ark~Micha~2015'
+  place: Nordens-Ark
+  mother: Micha_2010
+  father: Pabu_2010
+  year_1: '2014.05.15'
+  kittens:
+  - Polly_2015
+  - Calypso_2015
+  - Melissa_2015
+  - Aiolos_2015
   links: []
 - ID: 'Wild~Xining~2015'
   place: The-Wild
@@ -73,6 +93,22 @@
   - Zoe-Lyon_2016
   - Mania_2016
   links: []
+- ID: 'Nordens-Ark~Micha~2016'
+  place: Nordens-Ark
+  mother: Micha_2010
+  father: Pabu_2010
+  year_1: '2014.05.18'
+  kittens:
+  - Thomas-O-Malley_2016
+  links: []
+- ID: 'Rotterdam~Ma-noel~2017'
+  place: Rotterdam
+  mother: Ma-noel_2012
+  father: Pa-noel_temp
+  year_1: '2017.04.04'
+  kittens:
+  - Loesje_2017
+  links: []
 - ID: 'Saitama~Shar~2017'
   place: Saitama
   mother: Shar_2014
@@ -106,6 +142,15 @@
   - Dersu_2018
   - Drachun_2018
   links: []
+- ID: 'Chemnitz~Pema~2018'
+  place: Chemnitz
+  mother: Pema_2014
+  father: Norbu_2013
+  year_1: '2018.05.30'
+  kittens:
+  - Norbu_2018
+  - Bohus_2018
+  links: []
 - ID: 'Nasu~Polly~2019'
   place: Nasu
   mother: Polly_2015
@@ -114,6 +159,34 @@
   kittens:
   - Azu_2019
   - Eru_2019
+  links: []
+- ID: 'Chemnitz~Pema~2019'
+  place: Chemnitz
+  mother: Pema_2014
+  father: Norbu_2013
+  year_1: '2019.06'
+  kittens:
+  - Mimi_2019
+  links: []
+- ID: 'Nordens-Ark~Loesje~2020'
+  place: Nordens-Ark
+  mother: Loesje_2017
+  father: Thomas-O-Malley_2016
+  year_1: '2020.04.08'
+  kittens:
+  - Kubi_2020
+  - Makalu_2020
+  links: []
+- ID: 'Chemnitz~Pema~2020'
+  place: Chemnitz
+  mother: Pema_2014
+  father: Norbu_2013
+  year_1: '2018.04.22'
+  kittens:
+  - Fellini_2020
+  - Chengdu_2020
+  - Moira_2020
+  - Maura_2020
   links: []
 - ID: 'NSKZOO~Zara~2020'
   place: NSKZOO
@@ -154,6 +227,19 @@
   - Nar_2021
   - Minya_2021
   links: []
+- ID: 'Budapest~Borsika~2022'
+  place: Budapest
+  mother: Borsika_2014
+  father: Bohus_2018
+  year_1: '2022.03.23'
+  kittens:
+  - Aldan_2022
+  - Algyr_2022
+  - Altana_2022
+  - Arkas_2022
+  - Aysen_2022
+  - Aytas_2022
+  links: []
 - ID: 'NSKZOO~Mia~2022'
   place: NSKZOO
   mother: Mia_2016
@@ -187,8 +273,24 @@
   - Kokos_2023
   - Finik_2023
   links: []
-- ID: ''
-  place:
+- ID: 'Korkeasaari~Mimi~2023'
+  mother: Mimi_2019
+  father: Arkas_2022
+  year_1: '2023.06'
+  kittens:
+  - Prinsessa_2023
+  links: []
+- ID: 'Berlin~Charu~2023'
+  place: Berlin
+  mother: Charu_2020
+  father: Chengdu_2020
+  year_1: '2023'
+  kittens:
+  - Ula_2023
+  - Manuela_2023
+  links: []
+- ID: 'Ueno~Primula~2024'
+  place: Ueno
   mother: Primula_2017
   father: Klyon_2016
   year_1: '2024.04.13'
@@ -207,4 +309,12 @@
   - Teru_2024
   - Nagomu_2024
   - Mei_2024
+  links: []
+- ID: 'Korkeasaari~Mimi~2024'
+  mother: Mimi_2019
+  father: Arkas_2022
+  year_1: '2023.04.23'
+  kittens:
+  - Qatti-Matti_2024
+  - Qolli-Olli_2024
   links: []
