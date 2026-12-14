@@ -1,0 +1,30 @@
+type: array
+items:
+  type: object
+  required:
+    - ImgID
+    - author
+    - date
+    - link
+  properties:
+    ImgID:
+      type: string
+      pattern: '^[A-Za-z0-9\-]+_(wild|temp|[0-9]{4})_[0-9]+$'
+      examples:
+        - Zelenogorsk_wild_001
+        - Grusha_2017_001
+    author:
+      type: string
+    a2:
+      type: string
+      pattern: '^\S+@\S+$'
+    date:
+      type: string
+      oneOf:
+        - pattern: '^[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?$'
+        - pattern: '^~/[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?$'
+        - pattern: '^[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?/~$'
+        - pattern: '^[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?~$'
+    link:
+      type: string
+      pattern: '^\S+://\S+$'
