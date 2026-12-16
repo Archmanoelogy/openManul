@@ -3,6 +3,7 @@ items:
   type: object
   required:
     - ID
+  minProperties: 2
   properties:
     ID:
       type: string
@@ -41,12 +42,23 @@ items:
       minItems: 1
       items:
         type: object
-        required:
-          - time
         properties:
-          time:
-            type: string
-            pattern: '^[0-9SQ\.\?]+-[0-9SQ\.\?]+$'
+          from:
+            date:
+              type: string
+              oneOf:
+                - pattern: '^[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?$'
+                - pattern: '^~/[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?$'
+                - pattern: '^[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?/~$'
+                - pattern: '^[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?~$'
+          to:
+            date:
+              type: string
+              oneOf:
+                - pattern: '^[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?$'
+                - pattern: '^~/[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?$'
+                - pattern: '^[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?/~$'
+                - pattern: '^[0-9]{4}((\.[0-9]{2}(\.[0-9]{2})?)|\.[QS][1-4])?~$'
           zoo:
             type: string
             pattern: '^[A-Za-z\-]+$'

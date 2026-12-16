@@ -1,0 +1,40 @@
+type: array
+items:
+  type: object
+  required:
+    - ID
+  minProperties: 2
+  properties:
+    ID:
+      type: string
+      pattern: '^[A-Za-z0-9\-]+$'
+    info:
+      type: object
+      minProperties: 1
+      additionalProperties:
+        type: string
+        minLength: 1
+    lang_order:
+      type: array
+      minItems: 2
+      item:
+        type: string
+        minLength: 1
+    country:
+      type: object
+      minProperties: 1
+      additionalProperties:
+        type: string
+        minLength: 1
+    subregion:
+      type: object
+      minProperties: 1
+      additionalProperties:
+        type: string
+        minLength: 1
+    city:
+      type: object
+      minProperties: 1
+      additionalProperties:
+        type: string
+        minLength: 1

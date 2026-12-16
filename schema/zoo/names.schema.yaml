@@ -1,0 +1,33 @@
+type: array
+items:
+  type: object
+  required:
+    - ID
+    - name
+  properties:
+    ID:
+      type: string
+      pattern: '^[A-Za-z0-9\-]+$'
+    lat:
+      type: number
+      minimum: -90
+      maximum: 90
+    lng:
+      type: number
+      minimum: -180
+      maximum: 180
+    name:
+      type: object
+      minProperties: 1
+      additionalProperties:
+        type: string
+        minLength: 1
+    zoo_site:
+      type: string
+      pattern: '^\S+://\S+$'
+  if:
+    anyOf:
+      - required: [lat]
+      - required: [lng]
+  then:
+    required: [lat, lng]

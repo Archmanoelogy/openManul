@@ -8,11 +8,20 @@
   residents: 
   - nature: 
       zh: 哈萨克斯坦卡拉干达市野外
-    time: '?-2011'
+    from:
+      date: '?'
+    to:
+      date: '2011'
   - zoo: Karagandy
-    time: '2011-2013.S3'
+    from:
+      date: '2011'
+    to:
+      date: '2013.S3'
   - zoo: NSKZOO
-    time: '2013.S3-2026'
+    from:
+      date: '2013.S3'
+    to:
+      date: '2026'
   links: 
   - href: 'https://manulization.com/manuls/karaganda.html'
     title: |
@@ -29,9 +38,15 @@
       zh: 俄罗斯图瓦共和国野外
     time: '?-2013'
   - zoo: ZELZOO
-    time: '2013-2014.06.17'
+    from:
+      date: '2013'
+    to:
+      date: '2014.06.17'
   - zoo: NSKZOO
-    time: '2014.06.17-2026'
+    from:
+      date: '2014.06.17'
+    to:
+      date: '2026'
   links: 
   - href: 'https://manulization.com/manuls/manul-zelenogorsk.html'
     title: |
@@ -54,9 +69,15 @@
   residents:
   - nature:
       zh: 中国青海野外
-    time: '2015.04~-~/2015.12.31'
+    from: 
+      date: '2015.04~'
+    to:
+      date: '~/2015.12.31'
   - zoo: Xi-Ning
-    time: '~/2015.12.31-2022.10.10'
+    from:
+      date: '~/2015.12.31'
+    to:
+      date: '2022.10.10'
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=646'
     title: |
@@ -78,9 +99,13 @@
   residents:
   - nature:
       zh: 中国青海野外
-    time: '2015.04~-~/2015.12.31'
+    from:
+      date: '2015.04~'
+    to:
+      date: '~/2015.12.31'
   - zoo: Xi-Ning
-    time: '~/2015.12.31-'
+    from: 
+      date: '~/2015.12.31'
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=647'
     title: |
@@ -99,9 +124,13 @@
   residents:
   - nature:
       zh: 中国青海野外
-    time: '2014.04~-2014.05.21'
+    from:
+      date: '2014.04~'
+    to:
+      date: '2014.05.21'
   - zoo: Xi-Ning
-    time: '2014.05.21-'
+    from: 
+      date: '2014.05.21'
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=645'
     title: |
@@ -121,9 +150,15 @@
   residents:
   - nature:
       zh: 中国青海野外
-    time: '2019.04~-~/2019.12.31'
+    from:
+      date: '2019.04~'
+    to:
+      date: '~/2019.12.31'
   - zoo: Xi-Ning
-    time: '~/2019.12.31-2025.03.14'
+    from:
+      date: '~/2019.12.31'
+    to:
+      date: '2025.03.14'
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=649'
     title: |
