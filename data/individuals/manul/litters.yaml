@@ -168,6 +168,13 @@
   kittens:
   - Mimi_2019
   links: []
+- ID: 'Xi-Ning~SunXiaoman~2019'
+  mother: SunXiaoman_2014
+  father: SunSimiao_2015
+  year_1: '~/2019.S2'
+  kittens:
+  - AMao_2019
+  - AGou_2019
 - ID: 'Nordens-Ark~Loesje~2020'
   place: Nordens-Ark
   mother: Loesje_2017
@@ -227,6 +234,23 @@
   - Nar_2021
   - Minya_2021
   links: []
+- ID: 'Xi-Ning~SunShangxiang~2021'
+  mother: SunShangxiang_2019
+  father: SunSimiao_2015
+  year_1: '2021.05.07'
+  kittens:
+  - SunDaniang_2021
+  - SunDalang_2021
+  - SunErniang_2021
+  links: []
+- ID: 'Xi-Ning~SunXiaomei~2021'
+  mother: SunXiaomei_2015
+  father: SunSimiao_2015
+  year_1: '2021.05.17'
+  kittens:
+  - SunErlang_2021
+  - SunSanniang_2021
+  - XiaoBudian_2021
 - ID: 'Budapest~Borsika~2022'
   place: Budapest
   mother: Borsika_2014
@@ -240,6 +264,12 @@
   - Aysen_2022
   - Aytas_2022
   links: []
+- ID: 'Xi-Ning~SunXiaomei~2022'
+  mother: SunXiaomei_2015
+  father: SunSimiao_2015
+  year_1: '2022.05.21'
+  kittens:
+  - SunSanlang_2022
 - ID: 'NSKZOO~Mia~2022'
   place: NSKZOO
   mother: Mia_2016

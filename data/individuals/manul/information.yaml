@@ -175,3 +175,85 @@
   - href: 'https://t.me/archmanoelogy/14?comment=927'
     title: |
       Archmanoelogy Chat: After three days of medical treatment...
+- ID: SunDaniang_2021
+  gender: FEMALE
+  year_1: '2021.05.07'
+  year_2: '2024.03.17'
+  info:
+    zh: |
+      国内第一只人工繁育兔狲。2024年3月17日去世，初步诊断为子宫蓄脓。
+    en: |
+      <i>Daniang</i> in Chinese means <i>The first daughter</i>. She is the first artificially bred Manul in China. Died in pyometra in Mar 17, 2024<omr>2</omr>.
+  residents:
+  - zoo: Xi-Ning
+    from:
+      date: '2021.05.07'
+    to:
+      date: '2024.03.17'
+  links:
+  - href: 'https://t.me/archmanoelogy/14?comment=650'
+    title: |
+      Archmanoelogy Chat: Sun Daniang
+  - href: 'https://news.cctv.com/2024/03/19/ARTIE12Exwu6h0VuxLNXFPXM240319.shtml'
+    title: |
+      News: 中国首只人工繁育兔狲离世 民众网上怀念“狲大娘”
+- ID: SunSanlang_2022
+  gender: MALE
+  year_1: '2022.05.21'
+  year_2: '2026.02.09'
+  info:
+    zh: |
+      昵称“墩子”。之前被误以为是雌性，并被称为“小花”。
+    en: |
+      Nickname is <i>Dunzi</i>, meaning "stone block" because of his body shape. Once regarded as a female kitten so that he was also called <i>Xiaohua</i>, meaning <i>little flower</i>, to describe a picture where he was wearing a flower on the head.
+  residents:
+  - zoo: Xi-Ning
+    from:
+      date: '2022.05.21'
+    to:
+      date: '2026.02.09'
+  links:
+  - href: 'https://t.me/archmanoelogy/14?comment=651'
+    title: |
+      Archmanoelogy Chat: Sun Sanlang
+  - href: 'https://www.instagram.com/p/C7XzOPtiByR/?igsh=czhzMGNpMjBna2Js'
+    title: |
+      Instagram@dshuyumanul: Introduction to SunSanLang
+  - href: 'https://news.hsw.cn/system/2026/0213/1908828.shtml'
+    title: |
+      News: 西宁野生动物园人工繁育雄性兔狲“狲三郎”死亡 系“狲思邈”之子
+- ID: Lev_2014
+  gender: MALE
+  year_1: '2014.05.15'
+  year_2: '2025.03.24'
+  info:
+    zh: |
+      出生于新西伯利亚动物园，由母猫育养，名字来源于俄语的“狮子”。因幼年受伤左前肢弯曲。2016年6月到埼玉儿童动物自然公园，2017年Shar去世后到东山动物园，2020年迁往神户动物王国，2022年7月23日迁往那须动物王国。2025年3月24日因肝衰竭和肾衰竭去世。
+    en: |
+      Born in Novosibirsk Zoo and raised by a domestic cat. Named after lion in Russian. His left forelimb is bent because of the injury when young. Lived in Saitama Children's Zoo, Higashiyama Zoo, Kobe Animal Kingdom and Nasu Animal Kingdom. He died of liver and kidney failure on March 24, 2025.
+  residents:
+  - zoo: NSKZOO
+    from:
+      date: '2014.05.15'
+    to:
+      date: '2016.06'
+  - zoo: Saitama
+    from:
+      date: '2016.06'
+    to:
+      date: '2017'
+  - zoo: Higashiyama
+    from:
+      date: '2017'
+    to:
+      date: '2020'
+  - zoo: Kobe
+    from:
+      date: '2020'
+    to:
+      date: '2022.07.23'
+  - zoo: Nasu
+    from:
+      date: '2022.07.23'
+    to:
+      date: '2025.03.24'
