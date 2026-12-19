@@ -165,6 +165,9 @@
     en: Honey
     ru: Хани
     ja: ハ二ー
+  alias:
+    ja:
+    - キイロ
 - ID: Bayal_1998
   name:
     zh: 巴雅尔
@@ -1637,3 +1640,27 @@
   name:
     en: Mensu
     ru: Менсу
+- ID: Alula_2007
+  name:
+    en: Alula
+- ID: Beebop_2007
+  name:
+    en: Beebop
+- ID: Dandelion_temp
+  name:
+    en: Dandelion
+    zh: 蒲公英
+- ID: Peski_2009
+  name:
+    en: Peski
+- ID: Chipie_2017
+  name:
+    en: Chipie
+- ID: Midori_2012
+  name:
+    ja: ミドリ
+    en: Midori
+- ID: Pinku_2012
+  name:
+    ja: ピンク
+    en: Pinku

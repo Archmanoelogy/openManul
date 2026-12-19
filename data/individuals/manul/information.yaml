@@ -8,24 +8,18 @@
   residents: 
   - nature: 
       zh: 哈萨克斯坦卡拉干达市野外
-    from:
-      date: '?'
-    to:
-      date: '2011'
+      en: In the countryside near Karaganda, Kazakhstan
+    from: birth
+    to: '2011'
   - zoo: Karagandy
-    from:
-      date: '2011'
-    to:
-      date: '2013.S3'
+    from: '2011'
+    to: '2013.S3'
   - zoo: NSKZOO
-    from:
-      date: '2013.S3'
-    to:
-      date: '2026'
+    from: '2013.S3'
+    to: death
   links: 
   - href: 'https://manulization.com/manuls/karaganda.html'
-    title: |
-      Manulization: Karaganda
+    title: 'Manulization: Karaganda'
 - ID: Zelenogorsk_wild
   gender: MALE
   year_1: '2013~'
@@ -36,27 +30,23 @@
   residents: 
   - nature: 
       zh: 俄罗斯图瓦共和国野外
-    time: '?-2013'
+      en: In the wilds of the Tuva Republic, Russia
+    from: birth
+    to: '2013'
   - zoo: ZELZOO
-    from:
-      date: '2013'
-    to:
-      date: '2014.06.17'
+    from: '2013'
+    to: '2014.06.17'
   - zoo: NSKZOO
-    from:
-      date: '2014.06.17'
-    to:
-      date: '2026'
+    from: '2014.06.17'
+    to: death
   links: 
   - href: 'https://manulization.com/manuls/manul-zelenogorsk.html'
-    title: |
-      Manulization: Zelenogorsk
+    title: 'Manulization: Zelenogorsk'
   - href: 'https://www.youtube.com/shorts/BVTgx9TpAWM'
     title: |
       Youtube Video: Zelenogorsk the Pallas's cat warms his paws on his tail
   - href: 'https://ngs.ru/text/animals/2024/10/08/74180897'
-    title: |
-      News: Манул поцарапал посетительницу Новосибирского зоопарка и остался собой доволен
+    title: 'News: Манул поцарапал посетительницу Новосибирского зоопарка и остался собой доволен'
 - ID: SunSimiao_2015
   gender: MALE
   year_1: '2015'
@@ -69,25 +59,19 @@
   residents:
   - nature:
       zh: 中国青海野外
-    from: 
-      date: '2015.04~'
-    to:
-      date: '~/2015.12.31'
+      en: In the wilds of Qinghai, China
+    from: birth
+    to: '~/2015.12.31'
   - zoo: Xi-Ning
-    from:
-      date: '~/2015.12.31'
-    to:
-      date: '2022.10.10'
+    from: '~/2015.12.31'
+    to: death
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=646'
-    title: |
-      Archmanoelogy Chat: Sun Simiao
+    title: 'Archmanoelogy Chat: Sun Simiao'
   - href: 'https://news.ifeng.com/c/8EpS2oBzVVS'
-    title: |
-      News: 猫圈新晋顶流狲思邈，居然有这样的黑历史？
+    title: 'News: 猫圈新晋顶流狲思邈，居然有这样的黑历史？'
   - href: 'https://www.chinanews.com.cn/sh/2022/10-10/9870027.shtml'
-    title: |
-      News: 中国唯一圈养雄性兔狲“狲思邈”因进食卡喉窒息死亡
+    title: 'News: 中国唯一圈养雄性兔狲“狲思邈”因进食卡喉窒息死亡'
 - ID: SunXiaomei_2015
   gender: FEMALE
   year_1: '2015'
@@ -99,20 +83,16 @@
   residents:
   - nature:
       zh: 中国青海野外
-    from:
-      date: '2015.04~'
-    to:
-      date: '~/2015.12.31'
+      en: In the wilds of Qinghai, China
+    from: birth
+    to: '~/2015.12.31'
   - zoo: Xi-Ning
-    from: 
-      date: '~/2015.12.31'
+    from: '~/2015.12.31'
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=647'
-    title: |
-      Archmanoelogy Chat: Sun Xiaomei
+    title: 'Archmanoelogy Chat: Sun Xiaomei'
   - href: 'https://www.instagram.com/p/C7SsWyPC1bE/?igsh=bjdzam03b3Z4ZGM='
-    title: |
-      Instagram@dshuyumanul: Introduction to SunXiaoMei
+    title: 'Instagram@dshuyumanul: Introduction to SunXiaoMei'
 - ID: SunXiaoman_2014
   gender: FEMALE
   year_1: '2014'
@@ -124,20 +104,16 @@
   residents:
   - nature:
       zh: 中国青海野外
-    from:
-      date: '2014.04~'
-    to:
-      date: '2014.05.21'
+      en: In the wilds of Qinghai, China
+    from: '2014.04~'
+    to: '2014.05.21'
   - zoo: Xi-Ning
-    from: 
-      date: '2014.05.21'
+    from: '2014.05.21'
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=645'
-    title: |
-      Archmanoelogy Chat: Sun Xiaoman
+    title: 'Archmanoelogy Chat: Sun Xiaoman'
   - href: 'https://www.instagram.com/p/C7QHq1di9nN/?igsh=ZzI1eWc3aDFhY25y'
-    title: |
-      Instagram@dshuyumanul: Introduction to SunXiaoMan
+    title: 'Instagram@dshuyumanul: Introduction to SunXiaoMan'
 - ID: SunShangxiang_2019
   gender: FEMALE
   year_1: '2019'
@@ -150,31 +126,23 @@
   residents:
   - nature:
       zh: 中国青海野外
-    from:
-      date: '2019.04~'
-    to:
-      date: '~/2019.12.31'
+      en: In the wilds of Qinghai, China
+    from: birth
+    to: '~/2019.12.31'
   - zoo: Xi-Ning
-    from:
-      date: '~/2019.12.31'
-    to:
-      date: '2025.03.14'
+    from: '~/2019.12.31'
+    to: death
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=649'
-    title: |
-      Archmanoelogy Chat: Sun Shangxiang
+    title: 'Archmanoelogy Chat: Sun Shangxiang'
   - href: 'https://www.instagram.com/p/C7VK-17Cpqw/?igsh=dnF6eGQwb2xkY3Ru'
-    title: |
-      Instagram@dshuyumanul: Introduction to SunShangXiang
+    title: 'Instagram@dshuyumanul: Introduction to SunShangXiang'
   - href: 'https://www.bilibili.com/video/BV1BV4y1j7UG'
-    title: |
-      News: 市民捡到小动物 怀疑是“雪豹”
+    title: 'News: 市民捡到小动物 怀疑是“雪豹”'
   - href: 'https://www.bilibili.com/video/BV1wA411F7t6'
-    title: |
-      bilibili@圆掌: 兔狲繁育2–奇怪的狲尚香
+    title: 'bilibili@圆掌: 兔狲繁育2–奇怪的狲尚香'
   - href: 'https://t.me/archmanoelogy/14?comment=927'
-    title: |
-      Archmanoelogy Chat: After three days of medical treatment...
+    title: 'Archmanoelogy Chat: After three days of medical treatment...'
 - ID: SunDaniang_2021
   gender: FEMALE
   year_1: '2021.05.07'
@@ -186,17 +154,13 @@
       <i>Daniang</i> in Chinese means <i>The first daughter</i>. She is the first artificially bred Manul in China. Died in pyometra in Mar 17, 2024<omr>2</omr>.
   residents:
   - zoo: Xi-Ning
-    from:
-      date: '2021.05.07'
-    to:
-      date: '2024.03.17'
+    from: birth
+    to: death
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=650'
-    title: |
-      Archmanoelogy Chat: Sun Daniang
+    title: 'Archmanoelogy Chat: Sun Daniang'
   - href: 'https://news.cctv.com/2024/03/19/ARTIE12Exwu6h0VuxLNXFPXM240319.shtml'
-    title: |
-      News: 中国首只人工繁育兔狲离世 民众网上怀念“狲大娘”
+    title: 'News: 中国首只人工繁育兔狲离世 民众网上怀念“狲大娘”'
 - ID: SunSanlang_2022
   gender: MALE
   year_1: '2022.05.21'
@@ -208,20 +172,15 @@
       Nickname is <i>Dunzi</i>, meaning "stone block" because of his body shape. Once regarded as a female kitten so that he was also called <i>Xiaohua</i>, meaning <i>little flower</i>, to describe a picture where he was wearing a flower on the head.
   residents:
   - zoo: Xi-Ning
-    from:
-      date: '2022.05.21'
-    to:
-      date: '2026.02.09'
+    from: birth
+    to: death
   links:
   - href: 'https://t.me/archmanoelogy/14?comment=651'
-    title: |
-      Archmanoelogy Chat: Sun Sanlang
+    title: 'Archmanoelogy Chat: Sun Sanlang'
   - href: 'https://www.instagram.com/p/C7XzOPtiByR/?igsh=czhzMGNpMjBna2Js'
-    title: |
-      Instagram@dshuyumanul: Introduction to SunSanLang
+    title: 'Instagram@dshuyumanul: Introduction to SunSanLang'
   - href: 'https://news.hsw.cn/system/2026/0213/1908828.shtml'
-    title: |
-      News: 西宁野生动物园人工繁育雄性兔狲“狲三郎”死亡 系“狲思邈”之子
+    title: 'News: 西宁野生动物园人工繁育雄性兔狲“狲三郎”死亡 系“狲思邈”之子'
 - ID: Lev_2014
   gender: MALE
   year_1: '2014.05.15'
@@ -233,27 +192,1344 @@
       Born in Novosibirsk Zoo and raised by a domestic cat. Named after lion in Russian. His left forelimb is bent because of the injury when young. Lived in Saitama Children's Zoo, Higashiyama Zoo, Kobe Animal Kingdom and Nasu Animal Kingdom. He died of liver and kidney failure on March 24, 2025.
   residents:
   - zoo: NSKZOO
-    from:
-      date: '2014.05.15'
-    to:
-      date: '2016.06'
+    from: birth
+    to: '2016.06'
   - zoo: Saitama
-    from:
-      date: '2016.06'
-    to:
-      date: '2017'
+    from: '2016.06'
+    to: '2017'
   - zoo: Higashiyama
-    from:
-      date: '2017'
-    to:
-      date: '2020'
+    from: '2017'
+    to: '2020'
   - zoo: Kobe
-    from:
-      date: '2020'
-    to:
-      date: '2022.07.23'
+    from: '2020'
+    to: '2022.07.23'
   - zoo: Nasu
-    from:
-      date: '2022.07.23'
-    to:
-      date: '2025.03.24'
+    from: '2022.07.23'
+    to: death
+- ID: Lastochka_2014
+  gender: FEMALE
+  year_1: '2014.05.15'
+- ID: Mia_2016
+  gender: FEMALE
+  year_1: '2016.04.07'
+- ID: George_2018
+  gender: MALE
+  year_1: '2018.05.07'
+- ID: Eve_2020
+  gender: FEMALE
+  year_1: '2020.06.01'
+- ID: Chip_2020
+  gender: MALE
+  year_1: '2020.06.11'
+  residents:
+  - zoo: NSKZOO
+    from: birth
+    to: '2022.12.28'
+  - zoo: Barnaul
+    from: '2022.12.28'
+- ID: Earl_2020
+  gender: MALE
+  year_1: '2020.06.11'
+  year_2: '2022.10'
+- ID: Emma_2020
+  gender: FEMALE
+  year_1: '2020.06.11'
+  year_2: '2024'
+- ID: Lolo_2020
+  gender: FEMALE
+  year_1: '2020.06.11'
+- ID: Pepe_2020
+  gender: FEMALE
+  year_1: '2020.06.11'
+  residents:
+  - zoo: NSKZOO
+    from: birth
+    to: '2022.12.28'
+  - zoo: Barnaul
+    from: '2022.12.28'
+    to: '2026.01.21'
+  - zoo: SPBZOO
+    from: '2026.01.21'
+- ID: Adele_2020
+  gender: FEMALE
+  year_1: '2020.06.07'
+- ID: Achi_2020
+  gender: MALE
+  year_1: '2020.06.07'
+- ID: Altai_2014
+  gender: MALE
+  year_1: '2014.05.15'
+  year_2: '2022'
+- ID: Khan_2006
+  gender: MALE
+  year_1: '2006.05'
+  year_2: '2021'
+- ID: Sven_2014
+  gender: MALE
+  year_1: '2014.05.20'
+- ID: Namika_2018
+  gender: FEMALE
+  year_1: '2018.06.06'
+- ID: Altai_2016
+  gender: MALE
+  year_1: '2016.04.07'
+  info:
+    zh: |
+      2017年7月从新西伯利亚搬往乌德穆尔特共和国的伊热夫斯克市动物园，独自拥有两层楼的豪宅，头上有独特对称花纹<omr>1</omr>。
+  links:
+  - href: 'https://manulization.com/manuls/altay.html'
+    title: 'Manulization: Altay'
+- ID: Timofey_2020
+  gender: MALE
+  year_1: '2020.06.11'
+- ID: Calypso_2015
+  gender: FEMALE
+  year_1: '2015.05.15'
+  year_2: '2024.01'
+- ID: Manurumama_1995
+  gender: FEMALE
+  year_1: '1995'
+  year_2: '2012.01.12'
+  info:
+    zh: |
+      中国西部野外捕获个体，1996年5月1日从中国引入东山动物园。真实寿命可能高达18岁，是日本兔狲寿命纪录的保持者。日本初代狲妈。
+  residents:
+  - nature:
+      zh: 中国西部野外
+      en: The wilds of Western China
+    from: birth
+    to: '~/1996.05.01'
+  - zoo: Higashiyama
+    from: '1996.05.01'
+    to: death
+  links:
+  - href: 'https://note.com/shikishima14/n/n56f37e1a5481?magazine_key=m835b1976a681'
+    title: 'うしろまえこ: ハニー誕生など～日本のマヌルネコ年代記：2011年～2013年'
+  - href: 'https://youtu.be/PIDGaGBPHV0'
+    title: 'Youtube Video: 【国際マヌルネコの日★記念動画】日本のマヌルネコゆっくり風早口解説🐾 Introduction of Japanese manul Individuals'
+- ID: Manurupapa_1997
+  gender: MALE
+  year_1: '1997.06'
+  year_2: '2008.02.20'
+  info:
+    zh: |
+      中国西部野外捕获个体，1998年从中国引入东山动物园。日本初代狲爸。
+  residents:
+  - nature:
+      zh: 中国西部野外
+      en: The wilds of Western China
+    from: birth
+    to: '~/1998'
+  - zoo: Higashiyama
+    from: '1998'
+    to: death
+- ID: Honey_2012
+  gender: FEMALE
+  year_1: '2012.04.21'
+  info:
+    zh: |
+      出生于日本埼玉动物园，人工喂养，三胞胎中唯一存活个体<omr>1</omr>，幼年时称作“キイロ”，意为“黄色”<omr>2</omr>。2013年3月8日搬往东山动物园，与巨北配对<omr>3</omr>。2021年11月左手腕骨折，到2022年3月已经康复。曾在那须动物王国和神户动物园。
+    en: |
+      Born in Saitama Zoo in Apr 21, 2012. She is artificially bred and the only one of triplets who survived<omr>1<omr>. Her nickname when young is キイロ, which means <i>yellow</i> in Japanese<omr>2</omr>.Moved to Higashiyama Zoo to meet Jubei in March 8, 2013<omr>3<omr>.
+  residents:
+  - zoo: Saitama
+    from: birth
+    to: '2013.03.08'
+  - zoo: Higashiyama
+    from: '2013.03.08'
+  links:
+  - href: 'https://note.com/shikishima14/n/n56f37e1a5481'
+    title: 'うしろまえこ: ハニー誕生など～日本のマヌルネコ年代記：2011年～2013年'
+  - href: 'https://x.com/Polarbear_san/status/1122116854103719936'
+    title: 'x@Shigeo_K3: 2012年4月21日タビーさん初めて3頭……'
+  - href: 'https://www.tamakuma.club/2016/11/27/1684/'
+    title: 'たまくま倶楽部: 東山動物園　マヌルネコのハニーさん衝撃の瞬間！'
+- ID: Bayal_1998
+  gender: MALE
+  year_1: '1998.04'
+  year_2: '2012.04.23'
+  info:
+    zh: |
+      出生于中国西部野外。去世于上野动物园。
+  residents:
+  - nature:
+      zh: 中国西部野外
+      en: The wilds of Western China
+    from: birth
+    to: '~/2004'
+  - zoo: Ueno
+    from: '2004'
+    to: death
+  links:
+  - href: 'https://note.com/shikishima14/n/na8b705502877'
+    title: 'うしろまえこ: 2000年代初頭ごろに日本で生まれたマヌルネコたち～日本のマヌルネコ年代記：1999年～2010年'
+- ID: Lalah_2001
+  gender: FEMALE
+  year_1: '2001.03.31'
+  year_2: '2011.12.26'
+  info:
+    zh: |
+      出生于日本东山动物园，日本第一批人工繁育兔狲，去世于上野动物园。
+  residents:
+  - zoo: Higashiyama
+    from: birth
+    to: '~/2003.08'
+  - zoo: Ueno
+    from: '~/2003.08'
+    to: death
+  links:
+  - href: 'https://note.com/shikishima14/n/n56f37e1a5481'
+    title: 'うしろまえこ: ハニー誕生など～日本のマヌルネコ年代記：2011年～2013年'
+- ID: Yus_2010
+  gender: FEMALE
+  year_1: '2010.05.04'
+  info:
+    zh: |
+      名字来源于蒙古语“九”。
+- ID: Naima_2010
+  gender: MALE
+  year_1: '2010.05.04'
+  info:
+    zh: |
+      名字来源于蒙古语“八”。
+- ID: Doloo_2010
+  gender: MALE
+  year_1: '2010.05.04'
+  info:
+    zh: |
+      名字来源于蒙古语“七”。英语名称也称“Draw”。
+- ID: Primula_2017
+  gender: FEMALE
+  year_1: '2017.04.20'
+- ID: Sebastian_2004
+  gender: MALE
+  year_1: '2004.04.06'
+  year_2: '2017.05.29'
+- ID: Sylvie_2004
+  gender: FEMALE
+  year_1: '2004.04.06'
+  year_2: '2011.05'
+- ID: Oscar_2006
+  gender: MALE
+  year_1: '2006.04.06'
+  year_2: '2015.02.15'
+- ID: Tabby_2008
+  gender: FEMALE
+  year_1: '2008.05.06'
+  year_2: '2025.01.28'
+- ID: Lotus_2017
+  gender: MALE
+  year_1: '2017.04.20'
+- ID: Oliva_2017
+  gender: FEMALE
+  year_1: '2017.04.20'
+- ID: Pecky_2007
+  gender: FEMALE
+  year_1: '2007.08.20'
+  year_2: '2019.12.20'
+- ID: Iris_2017
+  gender: MALE
+  year_1: '2017.04.20'
+- ID: Bol_2014
+  gender: MALE
+  year_1: '2014.04.18'
+  year_2: '2025.07.07'
+- ID: Polly_2015
+  gender: FEMALE
+  year_1: '2015.05.15'
+  year_2: '2025.05.23'
+- ID: Grusha_2017
+  gender: MALE
+  year_1: '2017.04.20'
+- ID: Eru_2019
+  gender: MALE
+  year_1: '2019.04.22'
+- ID: Azu_2019
+  gender: FEMALE
+  year_1: '2019.04.22'
+- ID: Nar_2021
+  gender: MALE
+  year_1: '2021.03.28'
+- ID: Hal_2014
+  gender: FEMALE
+  year_1: '2014.04.18'
+  year_2: '2023.11'
+- ID: Sural_2014
+  gender: MALE
+  year_1: '2014.04.18'
+  year_2: '2018.03'
+- ID: Shar_2014
+  gender: FEMALE
+  year_1: '2014.04.18'
+  year_2: '2017.07.09'
+- ID: Emon_1999
+  gender: MALE
+  year_1: '1999.04.07'
+  year_2: '2015.03.15'
+- ID: Jubei_1999
+  gender: MALE
+  year_1: '1999.04.07'
+  year_2: '2013.06.14'
+- ID: Marimo_2001
+  gender: MALE
+  year_1: '2001.03.31'
+  year_2: '2010.05.20'
+- ID: Mary_2006
+  gender: FEMALE
+  year_1: '2006.03.31'
+  year_2: '2015.10.07'
+- ID: Markiza_2010
+  gender: FEMALE
+  year_1: '2010'
+  year_2: '2017'
+- ID: Snezhinka_2022
+  gender: FEMALE
+  year_1: '2022.06.06'
+- ID: Zara_2018
+  gender: FEMALE
+  year_1: '2018.05.20'
+- ID: Aisha_2016
+  gender: FEMALE
+  year_1: '2016.04.21'
+  year_2: '2022'
+- ID: Moose_2019
+  gender: MALE
+  year_1: '2019.03.26'
+  year_2: '2025.01.10'
+- ID: Tiina_2020
+  gender: FEMALE
+  year_1: '2020.04.01'
+- ID: Borsika_2014
+  gender: FEMALE
+  year_1: '2014.04.01'
+  year_2: '2023.07.08'
+- ID: Bohus_2018
+  gender: MALE
+  year_1: '2018.05.30'
+- ID: Aldan_2022
+  gender: MALE
+  year_1: '2022.03.23'
+- ID: Algyr_2022
+  gender: MALE
+  year_1: '2022.03.23'
+- ID: Altana_2022
+  gender: FEMALE
+  year_1: '2022.03.23'
+- ID: Arkas_2022
+  gender: MALE
+  year_1: '2022.03.23'
+- ID: Aysen_2022
+  gender: MALE
+  year_1: '2022.03.23'
+- ID: Aytas_2022
+  gender: MALE
+  year_1: '2022.03.23'
+- ID: Pabu_2010
+  gender: MALE
+  year_1: '2010'
+  year_2: '2016'
+- ID: Micha_2010
+  gender: FEMALE
+  year_1: '2010'
+  year_2: '2016'
+- ID: Petenka_2011
+  gender: MALE
+  year_1: '2011'
+  year_2: '2024.09.08'
+- ID: Bo_2017
+  gender: MALE
+  year_1: '2017.03.28'
+  year_2: '2024'
+- ID: Mushu_2017
+  gender: MALE
+  year_1: '2017.03.28'
+- ID: Pabu_2017
+  gender: MALE
+  year_1: '2017.03.28'
+- ID: Tate_2017
+  gender: MALE
+  year_1: '2017.03.28'
+- ID: Ting_2017
+  gender: FEMALE
+  year_1: '2017.03.28'
+- ID: Bataar_2018
+  gender: MALE
+  year_1: '2018.05.26'
+- ID: Kaz_2018
+  gender: MALE
+  year_1: '2018.05.26'
+- ID: Tashi_2018
+  gender: MALE
+  year_1: '2018.05.26'
+- ID: Nox_2018
+  gender: FEMALE
+  year_1: '2018.05.26'
+- ID: Pema_2018
+  gender: FEMALE
+  year_1: '2018.05.26'
+- ID: Eva_2016
+  gender: FEMALE
+  year_1: '2016.03.28'
+- ID: Klyon_2016
+  gender: MALE
+  year_1: '2016.04.07'
+- ID: Fellini_2020
+  gender: MALE
+  year_1: '2020.04.22'
+- ID: Mimi_2019
+  gender: FEMALE
+  year_1: '2019.06'
+- ID: Isabel_2020
+  gender: FEMALE
+  year_1: '2020.04.01'
+- ID: Laura_2020
+  gender: FEMALE
+  year_1: '2020.04.01'
+- ID: Manda_2013
+  gender: FEMALE
+  year_1: '2013'
+- ID: Norbu_2013
+  gender: MALE
+  year_1: '2013'
+  year_2: '2024.04'
+- ID: Pema_2014
+  gender: FEMALE
+  year_1: '2014'
+- ID: Bjorna_2014
+  gender: MALE
+  year_1: '2014.04.01'
+  year_2: '2023.03.13'
+- ID: Vadim_2009
+  gender: MALE
+  year_1: '2009.05.01'
+  year_2: '2020.01.03'
+- ID: Atlas_2020
+  gender: MALE
+  year_1: '2020.04.10'
+- ID: Jodi_2019
+  gender: FEMALE
+  year_1: '2019.03.26'
+- ID: Zarina_2016
+  gender: FEMALE
+  year_1: '2016.04.04'
+- ID: Nazar_2016
+  gender: MALE
+  year_1: '2016.04.21'
+- ID: Kubi_2020
+  gender: MALE
+  year_1: '2020.04.08'
+- ID: Alani_2019
+  gender: FEMALE
+  year_1: '2019.05.14'
+- ID: Altani_2019
+  gender: FEMALE
+  year_1: '2019.05.14'
+- ID: Cota_2019
+  gender: FEMALE
+  year_1: '2019.05.14'
+- ID: Khal_2019
+  gender: MALE
+  year_1: '2019.05.14'
+- ID: Yeke_2019
+  gender: MALE
+  year_1: '2019.05.14'
+- ID: Batu_2016
+  gender: MALE
+  year_1: '2016.04.04'
+- ID: Katarina_2012
+  gender: FEMALE
+  year_1: '2012'
+- ID: Sinok_2006
+  gender: MALE
+  year_1: '2006.04'
+- ID: Dima_2016
+  gender: MALE
+  year_1: '2016.04.07'
+- ID: Dersu_2018
+  gender: MALE
+  year_1: '2018.05.20'
+- ID: Sheb_2012
+  gender: MALE
+  year_1: '2012'
+  year_2: '2020~'
+- ID: Khvostik_2018
+  gender: MALE
+  year_1: '2018.05.07'
+  year_2: '2021~'
+- ID: Mars_2020
+  gender: MALE
+  year_1: '2020.04.08'
+- ID: Qara_2017
+  gender: FEMALE
+  year_1: '2017.03.19'
+  year_2: '2024.07.23'
+- ID: Jochi_2016
+  gender: MALE
+  year_1: '2016.07'
+- ID: Araatan_2016
+  gender: MALE
+  year_1: '2016.07'
+- ID: Temujin_2007
+  gender: MALE
+  year_1: '2007.03.16'
+  year_2: '2018.08.02'
+- ID: Pazi_2020
+  gender: MALE
+  year_1: '2020.04.26'
+- ID: Olaf_2014
+  gender: MALE
+  year_1: '2014.08.23'
+- ID: Shu_2023
+  gender: MALE
+  year_1: '2023.05.24'
+- ID: Malina_temp
+  gender: FEMALE
+- ID: Arkasha_temp
+  gender: MALE
+- ID: Skipa_temp
+  gender: FEMALE
+- ID: Satori_2012
+  gender: FEMALE
+  year_1: '2012'
+- ID: Innokenty_2015
+  gender: MALE
+  year_1: '2015.04.01'
+  year_2: '~/2026.05.31'
+- ID: Alice_2021
+  gender: FEMALE
+  year_1: '2021'
+  year_2: '2021.12~'
+- ID: Brunhilda_2021
+  gender: FEMALE
+  year_1: '2021'
+  year_2: '2021.12~'
+- ID: Kelen_temp
+  gender: FEMALE
+- ID: Bajun_2022
+  gender: MALE
+  year_1: '2022.06.06'
+  year_2: '2023.08.30'
+- ID: Akar_2020
+  gender: FEMALE
+  year_1: '2020'
+- ID: Ceba_2020
+  gender: FEMALE
+  year_1: '2020'
+- ID: Nancy_2017
+  gender: FEMALE
+  year_1: '2017.03.20'
+  year_2: '2024'
+- ID: Boris-Budapest_temp
+  gender: MALE
+  year_2: '2018'
+- ID: Stubsi_2016
+  gender: FEMALE
+  year_1: '2016.03.06'
+  year_2: '2025.01.17'
+- ID: Pluschi_2016
+  gender: FEMALE
+  year_1: '2016.03.06'
+- ID: Thomas-O-Malley_2016
+  gender: MALE
+  year_1: '2016.05.18'
+  year_2: '2024.07'
+- ID: Prinsessa_2023
+  gender: FEMALE
+  year_1: '2023.06'
+- ID: Pazzo_2016
+  gender: MALE
+  year_1: '2016.03.21'
+- ID: Loesje_2017
+  gender: FEMALE
+  year_1: '2017.04.04'
+- ID: Chengdu_2020
+  gender: MALE
+  year_1: '2020.04.22'
+- ID: Maneki-neko_2015
+  gender: FEMALE
+  year_1: '2015.04.01'
+- ID: Charu_2020
+  gender: FEMALE
+  year_1: '2020'
+- ID: Minya_2021
+  gender: FEMALE
+  year_1: '2021.03.28'
+- ID: Magellan_2020
+  gender: MALE
+  year_1: '2020.04.08'
+- ID: Nozomi_2017
+  gender: FEMALE
+  year_1: '2017.04'
+- ID: Vtora_temp
+  gender: FEMALE
+- ID: Grustinka_2023
+  gender: FEMALE
+  year_1: '2023.04.29'
+- ID: Penelope_2016
+  gender: FEMALE
+  year_1: '2016.03.21'
+- ID: Tull_2014
+  gender: MALE
+  year_1: '2014'
+- ID: Hopalong_temp
+  gender: MALE
+- ID: Tsara_temp
+  gender: FEMALE
+- ID: Molniya_2023
+  gender: MALE
+  year_1: '2023.04.29'
+- ID: Shir-Khan_temp
+  gender: MALE
+  year_1: '2013'
+  year_2: '2022'
+- ID: Melissa_2015
+  gender: FEMALE
+  year_1: '2015.05.15'
+- ID: Norbu_2018
+  gender: MALE
+  year_1: '2018.05.30'
+- ID: Johan_2020
+  gender: MALE
+  year_1: '2020.04.01'
+- ID: Salkhi_2017
+  gender: FEMALE
+  year_1: '2017.03.20'
+  year_2: '2025.05.12~'
+- ID: Misha_2016
+  gender: MALE
+  year_1: '2016.04.18'
+- ID: Kosoglazik_2018
+  gender: MALE
+  year_1: '2018.05.07'
+- ID: Vorace_2017
+  gender: MALE
+  year_1: '2017'
+- ID: Pomponnette_2016
+  gender: FEMALE
+  year_1: '2016.05.16'
+- ID: Sarnai_2016
+  gender: FEMALE
+  year_1: '2016.05.16'
+- ID: Finn_2016
+  gender: MALE
+  year_1: '2016.05.16'
+- ID: Brie_2022
+  gender: FEMALE
+  year_1: '2022.04.11'
+- ID: Subitai_temp
+  gender: MALE
+- ID: Yeshi_temp
+  gender: MALE
+- ID: Elvira_2008
+  gender: FEMALE
+  year_1: '2008'
+  year_2: '2022.01.04'
+- ID: Gimli_2016
+  gender: MALE
+  year_1: '2016.03.28'
+- ID: Tyrion_2016
+  gender: MALE
+  year_1: '2016.03.28'
+- ID: Luka_2010
+  gender: MALE
+  year_1: '2010.06.11'
+- ID: Minka_2013
+  gender: FEMALE
+  year_1: '2013.03.27'
+- ID: Alik_2010
+  gender: MALE
+  year_1: '2010.06.11'
+  year_2: '2024.03.16'
+- ID: Boke_2007
+  gender: MALE
+  year_1: '2007.03.28'
+- ID: Mischa_2017
+  gender: FEMALE
+  year_1: '2017.05.23'
+- ID: Midas_2020
+  gender: MALE
+  year_1: '2020.04.10'
+- ID: Perseus_2020
+  gender: MALE
+  year_1: '2020.04.10'
+- ID: Phyllaris_2020
+  gender: MALE
+  year_1: '2020.04.10'
+- ID: Ruby_2019
+  gender: FEMALE
+  year_1: '2019.03.26'
+- ID: Odlha_2022
+  gender: FEMALE
+  year_1: '2022.04.07'
+- ID: Rooster_2022
+  gender: MALE
+  year_1: '2022.04.07'
+- ID: Daod_2022
+  gender: FEMALE
+  year_1: '2022.04.07'
+- ID: Pa-noel_temp
+  gender: MALE
+  year_2: '2019.06.04'
+- ID: Ma-noel_2012
+  gender: FEMALE
+  year_1: '2012'
+  year_2: '2019.06.04'
+- ID: Borys_2011
+  gender: MALE
+  year_1: '2011.06.04'
+- ID: Mania_2016
+  gender: FEMALE
+  year_1: '2016'
+- ID: Mushdog_2011
+  gender: MALE
+  year_1: '2011'
+  year_2: '2022.10.06'
+- ID: Anya_2010
+  gender: FEMALE
+  year_1: '2010'
+  year_2: '2020.10'
+- ID: Olive_2020
+  gender: FEMALE
+  year_1: '2020.04.01'
+  year_2: '2025.02'
+- ID: Jessie_2016
+  gender: FEMALE
+  year_1: '2016.03.06'
+- ID: Khir_2017
+  gender: MALE
+  year_1: '2017.03.20'
+- ID: Rosa_2014
+  gender: FEMALE
+  year_1: '2014.03.30'
+  year_2: '2025.02'
+- ID: Makari_2023
+  gender: MALE
+  year_1: '2023.04.23'
+- ID: Luka_2023
+  gender: MALE
+  year_1: '2023.04.23'
+- ID: Kasper_2023
+  gender: MALE
+  year_1: '2023.04.23'
+- ID: Reza_2023
+  gender: MALE
+  year_1: '2023.04.23'
+- ID: Mikhail_2017
+  gender: MALE
+  year_1: '2017.03.20'
+- ID: Buck_2008
+  gender: MALE
+  year_1: '2008.04.01'
+- ID: Bella_2014
+  gender: FEMALE
+  year_1: '2014.03.30'
+  year_2: '2022'
+- ID: Yinto_2020
+  gender: MALE
+  year_1: '2020'
+- ID: Oto_2020
+  gender: MALE
+  year_1: '2020'
+- ID: Kulki_2020
+  gender: MALE
+  year_1: '2020'
+- ID: Akiko_2020
+  gender: MALE
+  year_1: '2020'
+- ID: Bozenka_2020
+  gender: FEMALE
+  year_1: '2020.04.08'
+- ID: Jethro_2014
+  gender: MALE
+  year_1: '2014.03.30'
+  year_2: '2024.05.14'
+- ID: Garab_2013
+  gender: MALE
+  year_1: '2013.03.27'
+  year_2: '2025.05.04'
+- ID: Tula_2007
+  gender: FEMALE
+  year_1: '2007.03.16'
+  year_2: '2018.05'
+- ID: Tashi_2014
+  gender: FEMALE
+  year_1: '2014.06'
+- ID: Wei-Shand_2007
+  gender: MALE
+  year_1: '2007.06.14'
+- ID: Caspian_2010
+  gender: MALE
+  year_1: '2010'
+- ID: Pamir_2010
+  gender: FEMALE
+  year_1: '2010'
+- ID: Uhlan-Bator_2010
+  gender: FEMALE
+  year_1: '2010'
+- ID: Aduva_2010
+  gender: MALE
+  year_1: '2010'
+- ID: Yeshi_2013
+  gender: MALE
+  year_1: '2013.03.27'
+- ID: Norbu_2017
+  gender: FEMALE
+  year_1: '2017.03.21'
+- ID: Batbayar_2017
+  gender: MALE
+  year_1: '2017.03.21'
+- ID: Belka_temp
+  gender: FEMALE
+- ID: Lina_2005
+  gender: FEMALE
+  year_1: '2005.03.28'
+  year_2: '2017'
+- ID: Bora_2007
+  gender: FEMALE
+  year_1: '2007.03.28'
+  year_2: '2013'
+- ID: Buster_2007
+  gender: MALE
+  year_1: '2007.03.28'
+- ID: Pavel_2010
+  gender: MALE
+  year_1: '2010.06.11'
+  year_2: '2015'
+- ID: Bella_2007
+  gender: FEMALE
+  year_1: '2007.03.28'
+  year_2: '2013'
+- ID: Princess_temp
+  gender: FEMALE
+- ID: Gobi_temp
+  gender: MALE
+- ID: Romulus_2005
+  gender: MALE
+  year_1: '2005.03.28'
+  year_2: '2015'
+- ID: Remus_2005
+  gender: MALE
+  year_1: '2005.03.28'
+  year_2: '2017'
+- ID: Yuri_temp
+  gender: MALE
+  year_2: '2009.10'
+- ID: Olga_temp
+  gender: FEMALE
+  year_2: '2011'
+- ID: Petruschka_temp
+  gender: FEMALE
+  year_2: '2005.02'
+- ID: Sonya_temp
+  gender: FEMALE
+  year_2: '2007'
+- ID: Nikolai_temp
+  gender: MALE
+  year_2: '2011'
+- ID: Boris_temp
+  gender: MALE
+  year_2: '2011'
+- ID: Ginger_temp
+  gender: FEMALE
+  year_2: '2007'
+- ID: Vera_temp
+  gender: FEMALE
+  year_2: '2014.05'
+- ID: Sophia_temp
+  gender: FEMALE
+- ID: Paval_temp
+  gender: MALE
+- ID: Spay_temp
+  gender: MALE
+- ID: Manuela_2023
+  gender: FEMALE
+  year_1: '2023'
+- ID: Collins_2019
+  gender: MALE
+  year_1: '2019.03.26'
+- ID: Buddy_2003
+  gender: MALE
+  year_1: '2003.04.05'
+  year_2: '2018.12.12'
+- ID: Dude_2003
+  gender: MALE
+  year_1: '2003.04.05'
+  year_2: '2016.12.14'
+- ID: Dean_2019
+  gender: MALE
+  year_1: '2019.03.26'
+- ID: Manni_temp
+  gender: MALE
+  year_2: '2014'
+- ID: Puff_temp
+  gender: MALE
+- ID: Peter_2022
+  gender: MALE
+  year_1: '2022.04.18'
+- ID: Poppy_2022
+  gender: FEMALE
+  year_1: '2022.04.18'
+- ID: Manu_2012
+  gender: MALE
+  year_1: '2012.04.23'
+  year_2: '2023'
+- ID: Nathu_2018
+  gender: MALE
+  year_1: '2018.06.06'
+  year_2: '2023.09.29'
+- ID: Rohtang_2018
+  gender: MALE
+  year_1: '2018.06.06'
+- ID: Rgasha_2016
+  gender: FEMALE
+  year_1: '2016.04.18'
+- ID: Chogori_2016
+  gender: FEMALE
+  year_1: '2016.04.18'
+  year_2: '2025.05'
+- ID: Pamir_2016
+  gender: MALE
+  year_1: '2016.04.18'
+- ID: Kisa_2016
+  gender: FEMALE
+  year_1: '2016.04.07'
+- ID: Riga_temp
+  gender: FEMALE
+  year_2: '2019'
+- ID: Tai-Chi_2017
+  gender: MALE
+  year_1: '2017.04.21'
+- ID: Haruto_2017
+  gender: MALE
+  year_1: '2017.04.21'
+- ID: Lara_temp
+  gender: FEMALE
+- ID: Alexandra_1998
+  gender: FEMALE
+  year_1: '1998.04'
+- ID: Nicholas_1998
+  gender: MALE
+  year_1: '1998.04'
+- ID: Alexey_temp
+  gender: MALE
+- ID: Nadia_2002
+  gender: FEMALE
+  year_1: '2002.03.30'
+- ID: Red_2002
+  gender: FEMALE
+  year_1: '2002.03.30'
+  year_2: '2016.10'
+- ID: Khan_2007
+  gender: MALE
+  year_1: '2007.06.14'
+- ID: Kumul_2009
+  gender: MALE
+  year_1: '2009'
+- ID: Borte_temp
+  gender: FEMALE
+  year_1: '2007~'
+- ID: Belka_2010
+  gender: FEMALE
+  year_1: '2010'
+- ID: Sasza_2016
+  gender: MALE
+  year_1: '2016.04.07'
+  year_2: '2021'
+- ID: Hursta_2007
+  gender: MALE
+  year_1: '2007'
+- ID: Igor_temp
+  gender: MALE
+- ID: Ivanna_temp
+  gender: FEMALE
+- ID: Katya_temp
+  gender: FEMALE
+- ID: Boris_2007
+  gender: MALE
+  year_1: '2007'
+  year_2: '2022.12'
+- ID: Natasha_2001
+  gender: FEMALE
+  year_1: '2001'
+- ID: Boris-in-BCR_temp
+  gender: MALE
+  year_2: '2003'
+- ID: Mau-Tse-Chow_temp
+  gender: MALE
+  year_2: '2004'
+- ID: Shaman_2022
+  gender: MALE
+  year_1: '2022.06.06'
+- ID: Snezhana_2022
+  gender: FEMALE
+  year_1: '2022.06.06'
+- ID: Shorokh_2022
+  gender: MALE
+  year_1: '2022.06.06'
+  year_2: '2024'
+- ID: Atlan_2016
+  gender: MALE
+  year_1: '2016'
+- ID: Gor-ye_temp
+  gender: MALE
+- ID: Pluton_2020
+  gender: MALE
+  year_1: '2020.04.08'
+- ID: Erwin_temp
+  gender: MALE
+- ID: Veselka_2023
+  gender: FEMALE
+  year_1: '2023.04.29'
+- ID: Kokos_2023
+  gender: MALE
+  year_1: '2023.04.29'
+- ID: Finik_2023
+  gender: MALE
+  year_1: '2023.04.29'
+- ID: Bartok_2016
+  gender: MALE
+  year_1: '2016.04.21'
+  year_2: '2023'
+- ID: Agneta_2014
+  gender: FEMALE
+  year_1: '2014.04.01'
+- ID: Chomutov-M_2010
+  gender: MALE
+  year_1: '2010'
+  year_2: '2021'
+- ID: Maura_2020
+  gender: FEMALE
+  year_1: '2020.04.22'
+- ID: Moira_2020
+  gender: FEMALE
+  year_1: '2020.04.22'
+- ID: Chomutov_2016
+  gender: MALE
+  year_1: '2016.03.06'
+- ID: Chomutov-F_2010
+  gender: FEMALE
+  year_1: '2010'
+  year_2: '2018'
+- ID: Chomutov-Nsk_2015
+  gender: FEMALE
+  year_1: '2015.04.01'
+- ID: Benny_2007
+  gender: MALE
+  year_1: '2007'
+- ID: Frida_2007
+  gender: FEMALE
+  year_1: '2007'
+- ID: Oto_2024
+  gender: FEMALE
+  year_1: '2024.04.19'
+- ID: Teru_2024
+  gender: FEMALE
+  year_1: '2024.04.19'
+  year_2: '2025.01.07'
+- ID: Nagomu_2024
+  gender: MALE
+  year_1: '2024.04.19'
+- ID: Mei_2024
+  gender: FEMALE
+  year_1: '2024.04.19'
+- ID: Okhin_2016
+  gender: FEMALE
+  year_1: '2016.07'
+- ID: Nuruu_temp
+  gender: FEMALE
+- ID: Bugai_2007
+  gender: MALE
+  year_1: '2007.04.11'
+- ID: Caesar_temp
+  gender: MALE
+- ID: Prima_temp
+  gender: FEMALE
+- ID: Moscow-Prague_2004
+  gender: MALE
+  year_1: '2004'
+- ID: Varvara_temp
+  gender: FEMALE
+- ID: Dymka_temp
+  gender: FEMALE
+  year_1: '2012'
+- ID: Shilka_temp
+  gender: FEMALE
+  year_1: '2012'
+- ID: Altai_2018
+  gender: MALE
+  year_1: '2018.05.20'
+  year_2: '2023.11.13'
+- ID: Xiaola_2023
+  gender: MALE
+  year_1: '2023'
+- ID: Kuohao_2023
+  gender: FEMALE
+  year_1: '2023'
+- ID: Uu_2023
+  gender: FEMALE
+  year_1: '2023'
+- ID: Fangfang_2023
+  gender: MALE
+  year_1: '2023'
+- ID: Gimpy_2003
+  gender: MALE
+  year_1: '2003.04.05'
+- ID: Safran_2024
+  gender: FEMALE
+  year_1: '2024.04.13'
+- ID: Abrikos_2024
+  gender: FEMALE
+  year_1: '2024.04.13'
+- ID: Figa_2024
+  gender: MALE
+  year_1: '2024.04.13'
+- ID: Qolli-Olli_2024
+  gender: MALE
+  year_1: '2024.04.23'
+- ID: Qatti-Matti_2024
+  gender: MALE
+  year_1: '2024.04.23'
+- ID: Mortti_2012
+  gender: MALE
+  year_1: '2012'
+  year_2: '2023.09.05'
+- ID: Dalai_2011
+  gender: FEMALE
+  year_1: '2011'
+- ID: Emo_2016
+  gender: FEMALE
+  year_1: '2016.05.16'
+- ID: Kudai_2016
+  gender: MALE
+  year_1: '2016.04.04'
+  year_2: '2021'
+- ID: Poes_temp
+  gender: FEMALE
+- ID: Mochi_temp
+  gender: FEMALE
+  year_2: '2007.12.11'
+- ID: Beijing-F1_temp
+  gender: FEMALE
+  year_2: '2013~'
+- ID: Beijing-F2_temp
+  gender: FEMALE
+  year_2: '2016'
+- ID: Agrunia_temp
+  gender: FEMALE
+- ID: Qatti_temp
+  gender: MALE
+- ID: Lenissei_2016
+  gender: MALE
+  year_1: '2016.04.07'
+- ID: Ula_2023
+  gender: FEMALE
+  year_1: '2023'
+- ID: Qara-Lympne_temp
+  gender: FEMALE
+- ID: Blade_temp
+  gender: MALE
+- ID: Oural_temp
+  gender: MALE
+- ID: Altai-in-Mulhouse_2014
+  gender: FEMALE
+  year_1: '2014.04.04'
+  year_2: '2023~'
+- ID: Jihl_2022
+  gender: FEMALE
+  year_1: '2022.05.20'
+- ID: Ewok_2022
+  gender: FEMALE
+  year_1: '2022.04.27'
+- ID: Timofey_2013
+  gender: MALE
+  year_1: '2013.05.14'
+  year_2: '2020'
+- ID: Qigong_2010
+  gender: MALE
+  year_1: '2010'
+  year_2: '2017.12.18'
+- ID: Drachun_2018
+  gender: MALE
+  year_1: '2018.05.20'
+- ID: Muztau_2016
+  gender: MALE
+  year_1: '2016.04.21'
+- ID: Zoe-Lyon_2016
+  gender: FEMALE
+  year_1: '2016.04.21'
+  year_2: '2022'
+- ID: Nike_2020
+  gender: FEMALE
+  year_1: '2020.04.08'
+- ID: Sierra_2003
+  gender: FEMALE
+  year_1: '2003.04.05'
+  year_2: '2009'
+- ID: Seven_2003
+  gender: FEMALE
+  year_1: '2003.04.05'
+- ID: Shasta_2003
+  gender: FEMALE
+  year_1: '2003.04.05'
+- ID: AMao_2019
+  year_1: '2019'
+  year_2: '2019'
+- ID: AGou_2019
+  year_1: '2019'
+  year_2: '2020'
+- ID: Child-of-Xiaomei_2020
+  year_1: '2020'
+  year_2: '2020.08'
+- ID: SunDalang_2021
+  gender: MALE
+  year_1: '2021.05.07'
+  year_2: '2021.08.22'
+- ID: SunErniang_2021
+  gender: FEMALE
+  year_1: '2021.05.07'
+  year_2: '2021.08.25'
+- ID: SunErlang_2021
+  gender: MALE
+  year_1: '2021.05.17'
+  year_2: '2021.08.10'
+- ID: SunSanniang_2021
+  gender: FEMALE
+  year_1: '2021.05.17'
+  year_2: '2021.08.30'
+- ID: XiaoBudian_2021
+  gender: MALE
+  year_1: '2021.05.17'
+  year_2: '2021.05.25'
+- ID: Lama_2011
+  gender: MALE
+  year_1: '2011'
+  year_2: '2013'
+- ID: Tashi_2024
+  gender: MALE
+  year_1: '2024.07'
+- ID: Meera_2024
+  gender: FEMALE
+  year_1: '2024.07.03'
+- ID: Goose_2024
+  gender: FEMALE
+  year_1: '2024.07.03'
+- ID: Fuggitivo_2022
+  gender: MALE
+  year_1: '2022.04.27'
+- ID: Jihlava-F_2016
+  gender: FEMALE
+  year_1: '2016.03.06'
+- ID: Wednesday_2022
+  gender: FEMALE
+  year_1: '2022.05.20'
+- ID: Jihlava-M_2020
+  gender: MALE
+  year_1: '2020.04.01'
+- ID: Makalu_2020
+  gender: MALE
+  year_1: '2020.04.08'
+- ID: Mani_2020
+  gender: FEMALE
+  year_1: '2020.04.01'
+  year_2: '2022.02.13'
+- ID: Aiolos_2015
+  gender: MALE
+  year_1: '2015.05.15'
+  year_2: '2019.10.14'
+- ID: Son-of-Eve-1_2024
+  gender: MALE
+  year_1: '2024.04.17'
+- ID: Son-of-Eve-2_2024
+  gender: MALE
+  year_1: '2024.04.17'
+- ID: Son-of-Eve-3_2024
+  gender: MALE
+  year_1: '2024.04.17'
+- ID: Son-of-Eve-4_2024
+  gender: MALE
+  year_1: '2024.04.17'
+- ID: Anya_2024
+  gender: FEMALE
+  year_1: '2024.04.17'
+- ID: Son-of-Lolo-1_2024
+  gender: MALE
+  year_1: '2024.04.12'
+- ID: Nezabudka_2024
+  gender: FEMALE
+  year_1: '2024.04.12'
+  year_2: '2024.09.28'
+- ID: Son-of-Lolo-3_2024
+  gender: MALE
+  year_1: '2024.04.12'
+- ID: Daughter-of-Lolo-4_2024
+  gender: FEMALE
+  year_1: '2024.04.12'
+- ID: Daughter-of-Lolo-5_2024
+  gender: FEMALE
+  year_1: '2024.04.12'
+- ID: Son-of-Lolo-6_2024
+  gender: MALE
+  year_1: '2024.04.12'
+- ID: Daughter-of-Lolo-7_2024
+  gender: FEMALE
+  year_1: '2024.04.12'
+- ID: Goroshinka_2025
+  gender: MALE
+  year_1: '2025.04'
+  year_2: '2025.06'
+- ID: Sprinter_2025
+  gender: MALE
+  year_1: '2025.04'
+- ID: Anchor_2025
+  gender: MALE
+  year_1: '2025.04'
+  year_2: '2025.11'
+- ID: Baralacha_2018
+  gender: FEMALE
+  year_1: '2018.06.06'
+- ID: Banihal_2018
+  gender: MALE
+  year_1: '2018.06.06'
+- ID: Batu_2019
+  gender: MALE
+  year_1: '2019.05.20'
+- ID: Fratello-Di-Manu_2012
+  gender: MALE
+  year_1: '2012.04.23'
+  year_2: '2017.08'
+- ID: Madre_1999
+  gender: FEMALE
+  year_1: '1999.03.28'
+  year_2: '2009.05.12'
+- ID: Padre_1999
+  gender: MALE
+  year_1: '1999.05.05'
+  year_2: '2007.11.26'
+- ID: La-Torbiera-F_2007
+  gender: FEMALE
+  year_1: '2007.04.23'
+  year_2: '2020~'
+- ID: La-Torbiera-M_2007
+  gender: MALE
+  year_1: '2007.04.23'
+  year_2: '2020~'
+- ID: Seccato_2016
+  gender: MALE
+  year_1: '2016.03.21'
+  year_2: '2019.07'
+- ID: Furioso_2016
+  gender: MALE
+  year_1: '2016.03.21'
+  year_2: '2018.03'
+- ID: Akkem_2025
+  gender: MALE
+  year_1: '2025.04.26'
+- ID: Berel_2025
+  gender: FEMALE
+  year_1: '2025.04.26'
+- ID: Katun_2025
+  gender: FEMALE
+  year_1: '2025.04.26'
+- ID: Mensu_2025
+  gender: MALE
+  year_1: '2025.04.26'

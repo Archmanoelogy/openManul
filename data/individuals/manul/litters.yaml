@@ -1,3 +1,191 @@
+# ===== 1998 =====
+- ID: 'Moscow~Unknown~1998'
+  place: Moscow
+  year_1: '1998.04'
+  kittens:
+  - Nicholas_1998
+  - Alexandra_1998
+# ===== 1999 =====
+- ID: 'Vienna~Unknown~1999'
+  place: Vienna
+  year_1: '1999.03.28'
+  kittens:
+  - Madre_1999
+- ID: 'Higashiyama~Manurumama~1999'
+  place: Higashiyama
+  mother: Manurumama_1995
+  father: Manurupapa_1997
+  year_1: '1999.04.07'
+  kittens:
+  - Jubei_1999
+  - Emon_1999
+- ID: 'Korkeasaari~Unknown~1999'
+  place: Korkeasaari
+  year_1: '1999.05.05'
+  kittens:
+  - Padre_1999
+# ===== 2000 =====
+# ===== 2001 =====
+- ID: 'Higashiyama~Manurumama~2001'
+  place: Higashiyama
+  mother: Manurumama_1995
+  father: Manurupapa_1997
+  year_1: '2001.03.31'
+  kittens:
+  - Lalah_2001
+  - Marimo_2001
+# ===== 2002 =====
+- ID: 'San-Diego~Alexandra~2002'
+  place: San-Diego
+  mother: Alexandra_1998
+  father: Nicholas_1998
+  year_1: '2002.03.30'
+  kittens:
+  - Nadia_2002
+  - Red_2002
+# ===== 2003 =====
+- ID: 'San-Diego~Alexandra~2003'
+  place: San-Diego
+  mother: Alexandra_1998
+  father: Nicholas_1998
+  year_1: '2003.04.05'
+  kittens:
+  - Gimpy_2003
+  - Seven_2003
+  - Sierra_2003
+  - Shasta_2003
+  - Buddy_2003
+  - Dude_2003
+# ===== 2004 =====
+- ID: 'Ueno~Lalah~2004'
+  place: Ueno
+  mother: Lalah_2001
+  father: Bayal_1998
+  year_1: '2004.04.06'
+  kittens:
+  - Sylvie_2004
+  - Sebastian_2004
+# ===== 2005 =====
+- ID: 'EFBC-FCC~Sonya~2005'
+  place: EFBC-FCC
+  mother: Sonya_temp
+  father: Boris_temp
+  year_1: '2005.03.28'
+  kittens:
+  - Romulus_2005
+  - Remus_2005
+  - Lina_2005
+# ===== 2006 =====
+# ===== 2007 =====
+- ID: 'Howletts~Unknown~2007'
+  place: Howletts
+  year_1: '2007.03.16'
+  kittens:
+  - Temujin_2007
+  - Tula_2007
+- ID: 'EFBC-FCC~Princess~2007'
+  place: EFBC-FCC
+  mother: Princess_temp
+  father: Yuri_temp
+  year_1: '2007.03.28'
+  kittens:
+  - Boke_2007
+  - Buster_2007
+  - Bora_2007
+  - Bella_2007
+- ID: 'La-Torbiera~Madre~2007'
+  place: La-Torbiera
+  mother: Madre_1999
+  father: Padre_1999
+  year_1: '2007.04.23'
+  kittens:
+  - La-Torbiera-M_2007
+  - La-Torbiera-F_2007
+- ID: 'Hertfordshire~Unknown~2007'
+  place: Hertfordshire
+  year_1: '2007.06.14'
+  kittens:
+  - Khan_2007
+  - Wei-Shand_2007
+- ID: 'Ueno~Lalah~2007'
+  place: Ueno
+  mother: Lalah_2001
+  father: Bayal_1998
+  year_1: '2007.08.20'
+  kittens:
+  - Pecky_2007
+# ===== 2008 =====
+- ID: 'Jihlava~Unknown~2008'
+  place: Jihlava
+  year_1: '2008.04.01'
+  kittens:
+  - Buck_2008
+- ID: 'Ueno~Lalah~2008'
+  place: Ueno
+  mother: Lalah_2001
+  father: Bayal_1998
+  year_1: '2008.05.06'
+  kittens:
+  - Tabby_2008
+# ===== 2009 =====
+- ID: 'Unknown~Unknown~2009'
+  year_1: '2009.05.01'
+  kittens:
+  - Kumul_2009
+  - Vadim_2009
+# ===== 2010 =====
+- ID: 'Ueno~Lalah~2010'
+  place: Ueno
+  mother: Lalah_2001
+  father: Bayal_1998
+  year_1: '2010.05.04'
+  kittens:
+  - Yus_2010
+  - Doloo_2010
+  - Naima_2010
+- ID: 'Red-River~Elvira~2010'
+  place: Red-River
+  mother: Elvira_2008
+  father: Subitai_temp
+  year_1: '2010.06.11'
+  kittens:
+  - Belka_2010
+  - Anya_2010
+  - Pavel_2010
+  - Luka_2010
+  - Alik_2010
+- ID: 'Jihlava~Unknown~2010'
+  place: Jihlava
+  year_1: '2010'
+  kittens:
+  - Chomutov-M_2010
+  - Micha_2010
+- ID: 'Smarden~Tula~2010'
+  place: Smarden
+  mother: Tula_2007
+  father: Wei-Shand_2007
+  year_1: '2010'
+  kittens:
+  - Pamir_2010
+  - Aduva_2010
+  - Caspian_2010
+  - Uhlan-Bator_2010
+# ===== 2011 =====
+- ID: 'Unknown~Elvira~2011'
+  mother: Elvira_2008
+  year_1: '2011'
+  father: Subitai_temp
+  kittens:
+  - Petenka_2011
+- ID: 'Parken~Frida~2011'
+  place: Parken
+  mother: Frida_2007
+  father: Benny_2007
+  year_1: '2011'
+  kittens:
+  - Lama_2011
+  - Dalai_2011
+# ===== 2012 =====
 - ID: 'Saitama~Tabby~2012'
   place: Saitama
   mother: Tabby_2008
@@ -5,7 +193,59 @@
   year_1: '2014.04.21'
   kittens:
   - Honey_2012
+  - Midori_2012
+  - Pinku_2012
   links: []
+- ID: 'Jihlava~Dandelion~2012'
+  place: Jihlava
+  mother: Dandelion_temp
+  father: Peski_2009
+  year_1: '2012.04.23'
+  kittens:
+  - Fratello-Di-Manu_2012
+  - Manu_2012
+- ID: 'NSKZOO~Unknown~2012'
+  place: NSKZOO
+  kittens:
+  - Sheb_2012
+  - Ma-noel_2012
+  year_1: '2012'
+- ID: 'Unknown~Unknown~2012'
+  year_1: '2012'
+  kittens:
+  - Mortti_2012
+  - Satori_2012
+# ===== 2013 =====
+- ID: 'EFBC-FCC~Bora~2013'
+  place: EFBC-FCC
+  mother: Bora_2007
+  father: Pavel_2010
+  year_1: '2013.03.27'
+  kittens:
+  - Garab_2013
+  - Yeshi_2013
+- ID: 'Moscow~Satori~2013'
+  place: Moscow
+  mother: Satori_2012
+  father: Qigong_2010
+  year_1: '2013.05.14'
+  kittens:
+  - Timofey_2013
+- ID: 'Unknown~Unknown~2013'
+  year_1: '2013'
+  kittens:
+  - Shir-Khan_temp
+  - Manda_2013
+# ===== 2014 =====
+- ID: 'Highland~Alula~2014'
+  place: Highland
+  mother: Alula_2007
+  father: Beebop_2007
+  year_1: '2014.03.30'
+  kittens:
+  - Rosa_2014
+  - Bella_2014
+  - Jethro_2014
 - ID: 'Nordens-Ark~Micha~2014'
   place: Nordens-Ark
   mother: Micha_2010
@@ -14,7 +254,15 @@
   kittens:
   - Borsika_2014
   - Bjorna_2014
+  - Agneta_2014
   links: []
+- ID: 'La-Torbiera~La-Torbiera-F~2014'
+  place: La-Torbiera
+  mother: La-Torbiera-F_2007
+  father: Fratello-Di-Manu_2012
+  year_1: '2014.04.04'
+  kittens:
+  - Altai-in-Mulhouse_2014
 - ID: 'Saitama~Tabby~2014'
   place: Saitama
   mother: Tabby_2008
@@ -36,6 +284,21 @@
   - Lev_2014
   - Altai_2014
   links: []
+- ID: 'SPBZOO~Vtora~2014'
+  place: SPBZOO
+  mother: Vtora_temp
+  father: Sinok_2006
+  year_1: '2014.05.20'
+  kittens:
+  - Sven_2014
+- ID: 'Smarden~Tula~2014'
+  place: Smarden
+  mother: Tula_2007
+  father: Wei-Shand_2007
+  year_1: '2014.06'
+  kittens:
+  - Tashi_2014
+# ===== 2015 =====
 - ID: 'NSKZOO~Markiza~2015'
   place: NSKZOO
   mother: Markiza_2010
@@ -66,6 +329,44 @@
   - SunSimiao_2015
   - SunXiaomei_2015
   links: []
+# ===== 2016 =====
+- ID: 'Chomutov~Chomutov-F~2016'
+  place: Chomutov
+  mother: Chomutov-F_2010
+  father: Chomutov-M_2010
+  year_1: '2016.03.06'
+  kittens:
+  - Chomutov_2016
+  - Jihlava-F_2016
+  - Pluschi_2016
+  - Jessie_2016
+  - Stubsi_2016
+- ID: 'La-Torbiera~La-Torbiera-F~2016'
+  place: La-Torbiera
+  mother: La-Torbiera-F_2007
+  father: Fratello-Di-Manu_2012
+  year_1: '2016.03.21'
+  kittens:
+  - Furioso_2016
+  - Pazzo_2016
+  - Seccato_2016
+  - Penelope_2016
+- ID: 'EFBC-FCC~Minka~2016'
+  place: EFBC-FCC
+  mother: Minka_2013
+  father: Luka_2010
+  year_1: '2016.03.28'
+  kittens:
+  - Tyrion_2016
+  - Gimli_2016
+  - Eva_2016
+- ID: 'Krakow~Unknown~2016'
+  place: Krakow
+  year_1: '2016.04.04'
+  kittens:
+  - Batu_2016
+  - Zarina_2016
+  - Kudai_2016
 - ID: 'NSKZOO~Markiza~2016'
   place: NSKZOO
   mother: Markiza_2010
@@ -80,6 +381,17 @@
   - Sasza_2016
   - Lenissei_2016
   links: []
+- ID: 'Brno~Rosa~2016'
+  place: Brno
+  mother: Rosa_2014
+  year_1: '2016.04.18'
+  father: Manu_2012
+  year_1: '2016.04.18'
+  kittens:
+  - Misha_2016
+  - Pamir_2016
+  - Rgasha_2016
+  - Chogori_2016
 - ID: 'NSKZOO~Lastochka~2016'
   place: NSKZOO
   mother: Lastochka_2014
@@ -93,6 +405,16 @@
   - Zoe-Lyon_2016
   - Mania_2016
   links: []
+- ID: 'Korkeasaari~Dalai~2016'
+  place: Korkeasaari
+  mother: Dalai_2011
+  father: Mortti_2012
+  year_1: '2016.05.16'
+  kittens:
+  - Pomponnette_2016
+  - Emo_2016
+  - Sarnai_2016
+  - Finn_2016
 - ID: 'Nordens-Ark~Micha~2016'
   place: Nordens-Ark
   mother: Micha_2010
@@ -101,6 +423,59 @@
   kittens:
   - Thomas-O-Malley_2016
   links: []
+- ID: 'Howletts~Nuruu~2016'
+  place: Howletts
+  mother: Nuruu_temp
+  father: Temujin_2007
+  year_1: '2016.07'
+  kittens:
+  - Jochi_2016
+  - Araatan_2016
+  - Okhin_2016
+- ID: 'Lympne~Qara-Lympne~2016'
+  place: Lympne
+  mother: Qara-Lympne_temp
+  father: Gor-ye_temp
+  year_1: '2016'
+  kittens:
+  - Atlan_2016
+# ===== 2017 =====
+- ID: 'Chomutov~Chomutov-F~2017'
+  place: Chomutov
+  mother: Chomutov-F_2010
+  father: Chomutov-M_2010
+  year_1: '2017.03.19'
+  kittens:
+  - Qara_2017
+- ID: 'EFBC-FCC~Minka~2017'
+  place: EFBC-FCC
+  mother: Minka_2013
+  father: Luka_2010
+  year_1: '2017.03.20'
+  kittens:
+  - Nancy_2017
+  - Salkhi_2017
+  - Mikhail_2017
+  - Khir_2017
+- ID: 'Mill-Mountain~Belka~2017'
+  place: Mill-Mountain
+  mother: Belka_temp
+  father: Yeshi_2013
+  year_1: '2017.03.21'
+  kittens:
+  - Batbayar_2017
+  - Norbu_2017
+- ID: 'Hogle~Hal~2017'
+  place: Hogle
+  mother: Hal_2014
+  father: Petenka_2011
+  year_1: '2017.03.28'
+  kittens:
+  - Mushu_2017
+  - Bo_2017
+  - Pabu_2017
+  - Ting_2017
+  - Tate_2017
 - ID: 'Rotterdam~Ma-noel~2017'
   place: Rotterdam
   mother: Ma-noel_2012
@@ -121,6 +496,19 @@
   - Iris_2017
   - Grusha_2017
   links: []
+- ID: 'Unknown~Unknown~2017'
+  year_1: '2017.04.21'
+  kittens:
+  - Haruto_2017
+  - Tai-Chi_2017
+- ID: 'Red-River~Eva~2017'
+  place: Red-River
+  mother: Eva_2016
+  father: Sural_2014
+  year_1: '2017.04'
+  kittens:
+  - Nozomi_2017
+# ===== 2018 =====
 - ID: 'NSKZOO~Lastochka~2018'
   place: NSKZOO
   mother: Lastochka_2014
@@ -142,6 +530,24 @@
   - Dersu_2018
   - Drachun_2018
   links: []
+- ID: 'Columbus~Manda~2017'
+  place: Columbus
+  mother: Manda_2013
+  father: Paval_temp
+  year_1: '2017.05.23'
+  kittens:
+  - Mischa_2017
+- ID: 'Hogle~Hal~2018'
+  place: Hogle
+  mother: Hal_2014
+  father: Petenka_2011
+  year_1: '2018.05.26'
+  kittens:
+  - Pema_2018
+  - Bataar_2018
+  - Kaz_2018
+  - Nox_2018
+  - Tashi_2018
 - ID: 'Chemnitz~Pema~2018'
   place: Chemnitz
   mother: Pema_2014
@@ -151,6 +557,28 @@
   - Norbu_2018
   - Bohus_2018
   links: []
+- ID: 'Brno~Rosa~2018'
+  place: Brno
+  mother: Rosa_2014
+  father: Misha_2016
+  year_1: '2018.06.06'
+  kittens:
+  - Baralacha_2018
+  - Nathu_2018
+  - Rohtang_2018
+  - Namika_2018
+  - Banihal_2018
+# ===== 2019 =====
+- ID: 'Miller-Park~Nozomi~2019'
+  place: Miller-Park
+  mother: Nozomi_2017
+  father: Misha_2016
+  year_1: '2019.03.26'
+  kittens:
+  - Ruby_2019
+  - Moose_2019
+  - Dean_2019
+  - Jodi_2019
 - ID: 'Nasu~Polly~2019'
   place: Nasu
   mother: Polly_2015
@@ -160,6 +588,24 @@
   - Azu_2019
   - Eru_2019
   links: []
+- ID: 'Wroclaw~Zarina~2019'
+  place: Wroclaw
+  mother: Zarina_2016
+  father: Nazar_2016
+  year_1: '2019.05.14'
+  kittens:
+  - Khal_2019
+  - Altani_2019
+  - Cota_2019
+  - Alani_2019
+  - Yeke_2019
+- ID: 'Jihlava~Jihlava-F~2019'
+  place: Jihlava
+  mother: Jihlava-F_2016
+  father: Peski_2009
+  year_1: '2019.05.20'
+  kittens:
+  - Batu_2019
 - ID: 'Chemnitz~Pema~2019'
   place: Chemnitz
   mother: Pema_2014
@@ -175,6 +621,31 @@
   kittens:
   - AMao_2019
   - AGou_2019
+# ===== 2020 =====
+- ID: 'Dakota~Ting~2020'
+  place: Dakota
+  mother: Ting_2017
+  father: Finn_2016
+  year_1: '2020.04.01'
+  kittens:
+  - Isabel_2020
+  - Tiina_2020
+  - Olive_2020
+  - Johan_2020
+- ID: 'La-Torbiera~Chipie~2020'
+  place: La-Torbiera
+  mother: Chipie_2017
+  year_1: '2020.04.01'
+  kittens:
+  - Jihlava-M_2020
+  - Mani_2020
+- ID: 'Unknown~Unknown~2020'
+  year_1: '2020.04.01'
+  kittens:
+  - Akar_2020
+  - Charu_2020
+  - Laura_2020
+  - Ceba_2020
 - ID: 'Nordens-Ark~Loesje~2020'
   place: Nordens-Ark
   mother: Loesje_2017
@@ -184,6 +655,27 @@
   - Kubi_2020
   - Makalu_2020
   links: []
+- ID: 'Poznan~Mania~2020'
+  place: Poznan
+  mother: Mania_2016
+  father: Borys_2011
+  year_1: '2020.04.08'
+  kittens:
+  - Pluton_2020
+  - Bozenka_2020
+  - Nike_2020
+  - Mars_2020
+  - Magellan_2020
+- ID: 'Birmingham~Mischa~2020'
+  place: Birmingham
+  mother: Mischa_2017
+  father: Bataar_2018
+  year_1: '2020.04.10'
+  kittens:
+  - Atlas_2020
+  - Midas_2020
+  - Phyllaris_2020
+  - Perseus_2020
 - ID: 'Chemnitz~Pema~2020'
   place: Chemnitz
   mother: Pema_2014
@@ -195,6 +687,13 @@
   - Moira_2020
   - Maura_2020
   links: []
+- ID: 'Great-Plains~Salkhi~2020'
+  place: Great-Plains
+  mother: Salkhi_2017
+  father: Kaz_2018
+  year_1: '2020.04.26'
+  kittens:
+  - Pazi_2020
 - ID: 'NSKZOO~Zara~2020'
   place: NSKZOO
   mother: Zara_2018
@@ -225,6 +724,24 @@
   - Pepe_2020
   - Timofey_2020
   links: []
+- ID: 'Banham~Bella~2020'
+  place: Banham
+  mother: Bella_2014
+  father: Khal_2019
+  year_1: '2020'
+  kittens:
+  - Akiko_2020
+  - Kulki_2020
+  - Yinto_2020
+  - Oto_2020
+- ID: 'Xi-Ning~SunXiaomei~2020'
+  place: Xi-Ning
+  mother: SunXiaomei_2015
+  father: SunSimiao_2015
+  year_1: '2020'
+  kittens:
+  - Child-of-Xiaomei_2020
+# ===== 2021 =====
 - ID: 'Ueno~Primula~2021'
   place: Ueno
   mother: Primula_2017
@@ -251,6 +768,7 @@
   - SunErlang_2021
   - SunSanniang_2021
   - XiaoBudian_2021
+# ===== 2022 =====
 - ID: 'Budapest~Borsika~2022'
   place: Budapest
   mother: Borsika_2014
@@ -264,6 +782,46 @@
   - Aysen_2022
   - Aytas_2022
   links: []
+- ID: 'Columbus~Tiina~2022'
+  place: Columbus
+  mother: Tiina_2020
+  father: Moose_2019
+  year_1: '2022.04.07'
+  kittens:
+  - Rooster_2022
+  - Odlha_2022
+  - Daod_2022
+- ID: 'Dakota~Laura~2022'
+  place: Dakota
+  mother: Laura_2020
+  father: Finn_2016
+  year_1: '2022.04.11'
+  kittens:
+  - Brie_2022
+- ID: 'Cotswold~Penelope~2022'
+  place: Cotswold
+  mother: Penelope_2016
+  father: Tull_2014
+  year_1: '2022.04.18'
+  kittens:
+  - Peter_2022
+  - Poppy_2022
+- ID: 'Jihlava~Jihlava-F~2022'
+  place: Jihlava
+  mother: Jihlava-F_2016
+  father: Makalu_2020
+  year_1: '2022.04.27'
+  kittens:
+  - Ewok_2022
+  - Fuggitivo_2022
+- ID: 'Jihlava~Rgasha~2022'
+  place: Jihlava
+  mother: Rgasha_2016
+  father: Jihlava-M_2020
+  year_1: '2022.05.20'
+  kittens:
+  - Jihl_2022
+  - Wednesday_2022
 - ID: 'Xi-Ning~SunXiaomei~2022'
   mother: SunXiaomei_2015
   father: SunSimiao_2015
@@ -291,6 +849,17 @@
   notes:
     zh: |
       园方未公布父亲信息，可能是乔治、伯爵或泽列。<omr>1</omr>
+# ===== 2023 =====
+- ID: 'Ross-Park~Jodi~2023'
+  place: Ross-Park
+  mother: Jodi_2019
+  father: Atlas_2020
+  year_1: '2023.04.23'
+  kittens:
+  - Makari_2023
+  - Kasper_2023
+  - Reza_2023
+  - Luka_2023
 - ID: 'NSKZOO~Eve~2023'
   place: NSKZOO
   mother: Eve_2020
@@ -303,6 +872,13 @@
   - Kokos_2023
   - Finik_2023
   links: []
+- ID: 'SPBZOO~Namika~2023'
+  place: SPBZOO
+  mother: Namika_2018
+  father: Sven_2014
+  year_1: '2023.05.24'
+  kittens:
+  - Shu_2023
 - ID: 'Korkeasaari~Mimi~2023'
   mother: Mimi_2019
   father: Arkas_2022
@@ -319,6 +895,20 @@
   - Ula_2023
   - Manuela_2023
   links: []
+# ===== 2024 =====
+- ID: 'NSKZOO~Lolo~2024'
+  place: NSKZOO
+  mother: Lolo_2020
+  father: Achi_2020
+  year_1: '2024.04.12'
+  kittens:
+  - Daughter-of-Lolo-5_2024
+  - Son-of-Lolo-6_2024
+  - Daughter-of-Lolo-4_2024
+  - Daughter-of-Lolo-7_2024
+  - Son-of-Lolo-3_2024
+  - Son-of-Lolo-1_2024
+  - Nezabudka_2024
 - ID: 'Ueno~Primula~2024'
   place: Ueno
   mother: Primula_2017
@@ -329,6 +919,17 @@
   - Abrikos_2024
   - Figa_2024
   links: []
+- ID: 'NSKZOO~Eve~2024'
+  place: NSKZOO
+  mother: Eve_2020
+  father: Zelenogorsk_wild
+  year_1: '2024.04.17'
+  kittens:
+  - Son-of-Eve-2_2024
+  - Son-of-Eve-4_2024
+  - Anya_2024
+  - Son-of-Eve-3_2024
+  - Son-of-Eve-1_2024
 - ID: 'Kobe~Azu~2024'
   place: Kobe
   mother: Azu_2019
@@ -348,3 +949,48 @@
   - Qatti-Matti_2024
   - Qolli-Olli_2024
   links: []
+- ID: 'NSKZOO~Snezhinka~2025'
+  place: NSKZOO
+  mother: Snezhinka_2022
+  father: Achi_2020
+  year_1: '2025.04.26'
+  kittens:
+  - Mensu_2025
+  - Berel_2025
+  - Katun_2025
+  - Akkem_2025
+- ID: 'Columbus~Tiina~2024'
+  place: Columbus
+  mother: Tiina_2020
+  father: Moose_2019
+  year_1: '2024.07.03'
+  kittens:
+  - Meera_2024
+  - Goose_2024
+- ID: 'Great-Plains~Salkhi~2024'
+  place: Great-Plains
+  mother: Salkhi_2017
+  father: Kaz_2018
+  year_1: '2024.07'
+  kittens:
+  - Tashi_2024
+- ID: 'NSKZOO~Mia~2025'
+  place: NSKZOO
+  mother: Mia_2016
+  father: Zelenogorsk_wild
+  year_1: '2025.04'
+  kittens:
+  - Goroshinka_2025
+  - Sprinter_2025
+  - Anchor_2025
+# ===== Uncertain Year =====
+- ID: 'Moscow~Unknown~temp'
+  place: Moscow
+  kittens:
+  - Sonya_temp
+  - Arkasha_temp
+  - Malina_temp
+- ID: 'Unknown~Unknown~temp'
+  kittens:
+  - Mau-Tse-Chow_temp
+  - Boris-in-BCR_temp
