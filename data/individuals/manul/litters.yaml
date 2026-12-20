@@ -974,6 +974,7 @@
   year_1: '2024.07'
   kittens:
   - Tashi_2024
+# ===== 2025 =====
 - ID: 'NSKZOO~Mia~2025'
   place: NSKZOO
   mother: Mia_2016
@@ -983,6 +984,30 @@
   - Goroshinka_2025
   - Sprinter_2025
   - Anchor_2025
+- ID: 'Higashiyama~Minya~2025'
+  place: Higashiyama
+  mother: Minya_2021
+  father: Eru_2019
+  year_1: '2025.08.06'
+  kittens:
+  - Nobu_2025
+  - Hide_2025
+  - Yasu_2025
+# ===== 2026 =====
+- ID: 'Kobe~Azu~2026'
+  place: Kobe
+  mother: Azu_2019
+  father: Nar_2021
+  year_1: '2026.05.12'
+  kittens:
+  - Sun_2026
+  - Komorebi_2026
+  - Bono_2026
+  - Haku_2026
+  - Nagi_2026
+  links:
+  - href: 'https://www.fukuishimbun.co.jp/articles/-/2642714'
+    title: 「世界最古」希少ネコ５匹誕生 神戸、すくすく成長中
 # ===== Uncertain Year =====
 - ID: 'Moscow~Unknown~temp'
   place: Moscow
