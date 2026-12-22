@@ -401,6 +401,25 @@
 - ID: Primula_2017
   gender: FEMALE
   year_1: '2017.04.20'
+  year_2: '2026.12.19'
+  info:
+    zh: |
+      “埼玉五子”之一，2019年5月搬往上野动物园参与繁育，后长期不在展出区域。2024年前后和子女公开展出。2026年12月30日检查出左前肢病理性骨折，为防止肿瘤转移实施截肢手术并暂停展出<omr>1</omr>。根据术后恢复情况于2月4日恢复展出，同年8月30日确认肿瘤转移至肺部，取消展出隔离静养<omr>2</omr>。2026年12月19日去世<omr>3</omr>。
+  residents:
+  - zoo: Saitama
+    from: birth
+    to: '2019.05'
+  - zoo : Ueno
+    from: '2019.05'
+    to: death
+  links:
+  - href: 'https://www.tokyo-zoo.net/ueno/news/7599/'
+    title: 'News: 展示休止中のマヌルネコ「プリームラ」の骨折と現状'
+  - href: 'https://www.tokyo-zoo.net/ueno/news/4186/'
+    title: 'News: 2026年8月18日更新：マヌルネコ「プリームラ」の展示終了について'
+  - href: 'https://www.tokyo-zoo.net/ueno/news/14763/index.html'
+    title: 'News: マヌルネコの「プリームラ」が死亡しました'
+    
 - ID: Sebastian_2004
   gender: MALE
   year_1: '2004.04.06'
