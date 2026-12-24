@@ -28,3 +28,5 @@ items:
     link:
       type: string
       pattern: '^\S+://\S+$'
+    cover:
+      type: boolean
